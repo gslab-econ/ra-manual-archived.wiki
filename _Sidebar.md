@@ -1,7 +1,3 @@
-*  [Master Project List](https://github.com/gslab-econ/ra-manual/wiki/Master-Project-List)
-*  [Outline](https://github.com/gslab-econ/ra-manual/wiki/Outline)
-
-**RA Manual**
   *  [Getting Started](https://github.com/gslab-econ/ra-manual/wiki/Getting-Started)
   *  Computing Environment
     *  [Workstations](https://github.com/gslab-econ/ra-manual/wiki/Workstations)
