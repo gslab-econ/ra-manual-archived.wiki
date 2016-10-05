@@ -1,5 +1,5 @@
 
-A project is a mid-to-long-term endeavor, such as writing a research paper or building a substantial new dataset. We define a separate category of "mini-projects" for those that are early explorations or that we expect to have a short lifespan. The current list of projects is https://github.com/gslab-econ/admin/wiki/Master-Project-List. 
+A project is a mid-to-long-term endeavor, such as writing a research paper or building a substantial new dataset. We define a separate category of "mini-projects" for those that are early explorations or that we expect to have a short lifespan.
 
 Each project (or GitHub repository) should have an associated project created in [EverHour](https://everhour.com/track/). The 'Mention' should be `@[REPO]` and the 'Project title' should be `[GITHUB ORGANIZATION]/[REPO]`.
 
