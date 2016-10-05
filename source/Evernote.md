@@ -1,0 +1,2 @@
+
+We use Evernote to share personal information between JMS & RPs, such as notes from quarterly meetings, information for PhD applications, etc. For full-time RPs, we will create a notebook called “YOURNAME - Shared” which we will share with you. It is your responsibility to keep this notebook organized and complete. When you post something you want us to see (new meeting summary, etc.) you should alert us by email.
