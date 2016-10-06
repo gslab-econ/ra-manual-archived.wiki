@@ -1,5 +1,5 @@
 
-Sometimes, the lab works to accomplish a pre-defined set of related or thematically similar goals during a pre-determined and fixed period of time. We call these periods *sprints*. At the beginning of a sprint, MG and/or JMS establish its goals and principal tasks. Ideally, the goal is achieved and its tasks completed by the sprint's end. Lab members should not expect that work on any of a sprint's tasks will continue after the sprint's conclusion.
+Sometimes the lab works to accomplish a pre-defined set of related or thematically similar goals during a pre-determined and fixed period of time. We call these periods *sprints*. At the beginning of a sprint, MG and/or JMS establish its goals and principal tasks. Ideally, the goal is achieved and its tasks completed by the sprint's end. Lab members should not expect that work on any of a sprint's tasks will continue after the sprint's conclusion.
 
 ### Organization
 
