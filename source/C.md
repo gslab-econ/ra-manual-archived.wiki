@@ -3,7 +3,7 @@ C is a low level procedural programming language. C is very fast because it is v
 
 #### Understand pointers
 
-The pointer is one of the distinctive features of C and C++. Pointers are versatile and powerful, but thei use can also lead to disasters. Before diving into C coding, one should understand pointers well - most of the other differences between C and other languages are mainly in the syntax. C pointers relate directly to how machine deals with memory allocation and complicated data structures such as matrices, strings. At the end of this C manual we provide a list of tutorials and references that can be very helpful in learning about pointers.
+The pointer is one of the distinctive features of C and C++. Pointers are versatile and powerful, but their use can also lead to disasters. Before diving into C coding, one should understand pointers well - most of the other differences between C and other languages are mainly in the syntax. C pointers relate directly to how machine deals with memory allocation and complicated data structures such as matrices, strings. At the end of this C manual we provide a list of tutorials and references that can be very helpful in learning about pointers.
 
 #### Memory allocation for pointers
 
