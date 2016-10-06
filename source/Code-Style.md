@@ -108,7 +108,7 @@ The alternative ordering would be by function hierarchy: `main`, `func_I`, `func
 
 Use overriding methods instead of switches where appropriate.
 
-For most projects we use object-oriented programming (OOP). In this paradigm we define classes of objects which have associated properties and methods. Instead of, say, creating a several seperate variables and defining a function to operate on them, we can define an object class which has the variables as properties and the function as a method. We can also define subclasses, which inherit all the properties and methods of the superclass except those explicity changed in the subclass file.
+For most projects we use object-oriented programming (OOP). In this paradigm we define classes of objects which have associated properties and methods. Instead of, say, creating several separate variables and defining a function to operate on them, we can define an object class which has the variables as properties and the function as a method. We can also define subclasses, which inherit all the properties and methods of the superclass except those explicitly changed in the subclass file.
 
 There are several reasons why we might want to use OOP. One reason is that creating classes and subclasses is a much clearer way of coding a model with several different variants than writing a program with a lot of if/else switches.
 
