@@ -18,7 +18,7 @@ git commit -m "#234 #123 Change something else"
 It is possible (though discouraged unless absolutely necessary) for a commit to reference an issue in a different repository. To reference the appropriate issue and repository, we use the syntax `{owner}/{repository}#{issue_number}`. So a commit command in this situation would be
 
 ```
-git commit -m "gslab-econ/admin#123 Change something over here"
+git commit -m "gslab-econ/ra-manual#123 Change something over here"
 ```
 
 A good commit message is concise and descriptive. Ideally, the message is a single line of text that explains what you did and why you did it. Below are some examples of good and bad commit messages
