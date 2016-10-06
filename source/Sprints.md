@@ -12,9 +12,9 @@ the summarisation of materials already posted on GitHub.
 MG/JMS will select one lab member as the sprint captain. The sprint captain has three key responsibilities. 
   *  The captain must add the dates of the sprint to the GSLab Google Calendar using the convention `[repo: milestone] Sprint`. Meeting times should be added to the calendar as well. 
   *  The captain must add the tasks in the sprint as GitHub issues. Typically, the estimated time to complete an issue should not exceed one workday. As a general principle, issues should be made at a granular level. For example, it is better to make one issue `write code for big new feature` and another `debug code for big new feature` than it is to make the single issue `add big new feature`.  
-  *  The captain must make a [waffle](https://waffle.io/) to help visualize progress on the sprint, and generally supervise this progress with a view to ensuring that lab members are appropriately prioritising issues. 
+  *  The captain must make a [waffle](https://waffle.io/) to help visualize progress on the sprint, and generally supervise this progress with a view to ensuring that lab members are appropriately prioritizing issues. 
 
-Each sprint is associated with a milestone on GitHub. We should attached this milestone to each of a sprint's issues and use 
+Each sprint is associated with a milestone on GitHub. We should attach this milestone to each of a sprint's issues and use 
 the following labels to track the status of these issues. 
   *  The `ready` label identifies that assignees may begin working on an issue;
   *  The `in progress` label marks that an assignee has started working on an issue but that the issue is not ready to be closed.
