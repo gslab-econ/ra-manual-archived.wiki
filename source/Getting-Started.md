@@ -3,7 +3,7 @@ Welcome to the GSLab! First, you should read the document [*Code and Data for th
 
 We use a core set of tools in the lab. Please familiarize yourself with these tools. Helpful resources are listed below each tool. After you read this RA manual, we will assign you to a practice task that will give you hands-on experience with our basic tools and workflow. 
 
-*GitHub* is our task management system. The fastest way to learn GitHub as a task management system is to look through the GitHub pages associated with different lab projects.
+Our task management system is *GitHub*. The fastest way to learn GitHub as a task management system is to look through the GitHub pages associated with different lab projects.
 
 The *command line* is our means of implementing tools. 
 
