@@ -115,7 +115,7 @@ Some general notes:
 
   *  A list of any inconsistencies between text and code
 
-Task [SOURCE]: Check Acknowledgment of Sources 
+## Task [SOURCE]: Check Acknowledgment of Sources 
 
 ### Goals 
 
