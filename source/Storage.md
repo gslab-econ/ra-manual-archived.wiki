@@ -28,7 +28,7 @@ We use Google Drive to store large raw and intermediate data files. Raw data fil
 
 ##### Basic Workflow 
 
-* `gdrive about` to log in your google drive account 
+* Use `gdrive about` to log in your Google Drive account.
 
 Download: 
 * `gdrive list -q "name contains ' ' "` to search for the fileID of desired file/directory 
