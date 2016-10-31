@@ -102,6 +102,8 @@ Some general notes:
   *  A version of text.pdf with comments noting, for each table and figure, either (i) a place it is referenced in the paper or online appendix, or (ii) that the table or figure does not appear to be referenced.
 
   *  A version of the online appendix with comments noting, for each table and figure, either (i) a place it is referenced in the paper or online appendix, or (ii) that the table or figure does not appear to be referenced, as well as whether the object is in the correct position.
+ 
+  * Versions of the preceding files labeled "for attention" that include only flags for items that need review.
 
 ## Task [DEF]: Check sample and variable definitions 
 
