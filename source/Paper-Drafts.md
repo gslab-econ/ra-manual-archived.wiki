@@ -11,6 +11,8 @@ For style questions not explicitly addressed here, we will follow whatever the A
 
   *  Separate multiple references in parenthetical references with semicolons not commas: “(Gentzkow and Shapiro 2006; Shapiro 2012)” not “(Gentzkow and Shapiro 2006, Shapiro 2012)”
 
+  * No nested parentheses in parenthetical references: "Some authors (e.g., Gentzkow and Shapiro 2010)..." not "Some authors (e.g., Gentzkow and Shapiro (2010))..."
+
   *  Use numerals for numbers >=10 (“increases 10 percentage points”) and write out numbers <10 (“increases nine percentage points”). This rule should be broken when necessary to maintain parallelism (“with 3, 12, and 100 observations respectively” not “with three, 12, and 100 observations respectively”).
 
   *  Titles of sections and subsections, tables and figures, axis labels, row and column headers in tables, etc. are all written with only the first letter capitalized, not in “title caps” (e.g., “Log population” not “Log Population” and "Main results" not "Main Results").
