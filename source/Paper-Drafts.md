@@ -1,5 +1,6 @@
-
 For style questions not explicitly addressed here, we will follow whatever the AER does.
+
+  *  Except where noted below, we use a "conversational" rule to decide where to put commas. There is no need to flag commas to be added or subtracted unless there is a clear typo or a significant issue of clarity or ambiguity.
 
   *  References to numbered tables, figures, sections, appendixes, and equations should not be capitalized: “See table 3 and equation 4” not “See Table 3 and Equation 4.”
 
@@ -13,10 +14,11 @@ For style questions not explicitly addressed here, we will follow whatever the A
 
   * No nested parentheses in parenthetical references: "Some authors (e.g., Gentzkow and Shapiro 2010)..." not "Some authors (e.g., Gentzkow and Shapiro (2010))..."
 
-  * Posessive apostrophe before parenthetical reference: "Gentzkow's (2006) approach" not "Gentzkow (2006)'s approach"
+  * Possessive apostrophe before parenthetical reference: "Gentzkow's (2006) approach" not "Gentzkow (2006)'s approach"
 
   *  Use numerals for numbers >=10 (“increases 10 percentage points”) and write out numbers <10 (“increases nine percentage points”). This rule should be broken when necessary to maintain parallelism (“with 3, 12, and 100 observations respectively” not “with three, 12, and 100 observations respectively”).
 
   *  Titles of sections and subsections, tables and figures, axis labels, row and column headers in tables, etc. are all written with only the first letter capitalized, not in “title caps” (e.g., “Log population” not “Log Population” and "Main results" not "Main Results").
 
   *  The “references” section of the online appendix should include only those references cited in the online appendix but *not* cited in the body of the paper.
+
