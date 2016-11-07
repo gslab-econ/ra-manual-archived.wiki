@@ -69,6 +69,10 @@ Some general notes:
 
   *  Typos, spelling/grammar errors, unclear wording, etc. corrected (don’t forget to include table notes, figure notes, footnotes, axis labels, appendices, etc.)
 
+  *  Commas can be ignored (both those you think should be deleted and those you think should be added), unless there is a clear typo or a significant issue of clarity or ambiguity.
+
+  *  For issues that recur multiple times in a document, you should send MG/JMS a note via the comment thread providing examples. They will weigh in with instructions to (i) make a change to address the issue throughout immediately; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. They should also provide instructions whether the Draft Style Guide section of the RA manual should be updated to address the issue for future projects.
+
   *  Follow rules outlined in “Draft Style Guide” section of RA manual
 
   *  References to any sections of the paper or tables or figures check out, in the sense that the referenced object exists and seems to have the information promised by the reference
