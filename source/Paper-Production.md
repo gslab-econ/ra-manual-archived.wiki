@@ -81,7 +81,7 @@ Some general notes:
 
   *  If you notice a recurring issue, let MG/JMS know immediately via comment thread, and provide examples in the thread. MG/JMS will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
 
-  *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools.
+  *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by MG/JMS per the preceding.
 
 ## Task [FACT]: Check all factual claims made in the paper 
 
