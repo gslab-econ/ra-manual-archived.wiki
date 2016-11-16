@@ -7,12 +7,16 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 * The form of the deliverable may be:
   - Content added to the draft, slides, online appendix, or ondeck appendix in the repository
-  - A markdown file stored in an `issues/###-brief_description` subdirectory with the naming scheme `issues/###-brief_description/[REPO]-###.md`, where ### corresponds with the issue number
+  - A markdown file stored in a `/issues/` subdirectory.
   - A final summary comment in the task comment thread (only for small tasks where the deliverable content is no more than a paragraph or so of text)
 
 * The deliverable should be self-contained. It should usually begin with a concise summary of the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from a task from the deliverable without looking back at the comment thread or task description. The source of any figures, tables, or statistics should also be clear; this will be automatic for markdown files or checked in drafts, slides, etc. so long as figures and tables are produced form links to checked in files in the repository.
 
-* The final comment at the time a task is closed should include a clear pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft).
+* The final comment at the time a task is closed should include a clear, revision-stable pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft).
+
+* If an `/issues/` subdirectory is used, it should be versioned in git within the issue branch.
+
+* The `/issues/` subdirectory should be deleted before merging into the master branch. The revision stable link at the end of the task thread will still work.
 
 ### Creating a task:
 
