@@ -1,11 +1,11 @@
 
 Our standard repository template can be found at https://github.com/gslab-econ/template. 
 
-#### readme.md
+### readme.md
 
  * All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLAB standard build software or environment settings and all non-standard build software or environment settings. 
 
-#### /source/ and /build/
+### /source/ and /build/
 
  * The `source` and `build` directories typically have a parallel structure (i.e.., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
 
@@ -18,17 +18,17 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
  * `build/externals` is NOT cached (see below with regards to caching).
 
-#### /source/lib/
+### /source/lib/
 
  * We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the repository. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
 
  * The `/source/lib/` directory should be committed to the GitHub repository for versioning.
 
-#### cache directory
+### cache directory
 
  * Scons allows users to point towards a [cache](http://scons.org/doc/2.0.1/HTML/scons-user/c4213.html) of already built targets. This is used to speed up builds when certain targets have long development times.
 
-#### /release/
+### /release/
 
  * The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
 
