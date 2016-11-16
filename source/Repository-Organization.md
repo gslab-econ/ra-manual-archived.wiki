@@ -1,59 +1,41 @@
 
-This page outlines how repositories for projects should be organized. By default, each project should have one repository with clearly documented dependencies between its directories and to external sources.
-
-### Directories
-
-We use a standard set of directories in each repository. Each directory has a standard purpose and storage location across repositories. The following repository organization will appear in almost every repository:
-```
-readme.md
-source
-output
-lib
-data
-results
-issues 
-```
+Our standard repository template can be found at https://github.com/gslab-econ/template. 
 
 #### readme.md
 
 All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLAB standard build software or environment settings and all non-standard build software or environment settings. 
 
-#### source and output
+#### /source/ and /build/
 
-The `source` directory stores code specific to a given subtopic or a task.  In `output`, we store log files and small outputs from the code in `source`. These two directories have a parallel structure. Any subdirectory or file in `source` should appear in the same relative location in `output`. And any code run from `source` should send some output to the `output` subdirectory in the same location. 
+The `source` and `build` directories typically have a parallel structure (i.e.., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
 
-Most repositories will contain at least two subdirectories in `source` and `output`: `data` and `analysis`. 
+All external data/files should be placed in `build/external` when downloaded. 
 
-  *  The code in `source/data` is for the download of data from Google Drive (or other external data locations) and the production of "first-level" intermediate data, which is typically stored in either `output/data` or `data` depending on the size of the files.
-  *  The code in `source/analysis` is for the analysis of all intermediate data and the production of "higher-level" intermediate data. The code in `source/analysis` typically writes to `output/analysis` or `results` depending on the size of the files.
+#### /source/lib/
 
-Repositories associated with a project involving a paper or talk will also contain `paper` and/or `talk` subdirectories in `source` and `output`.
+We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the repository. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
 
-The `source` and `output` directories should be committed to the GitHub repository for versioning.
+The `/source/lib/` directory should be committed to the GitHub repository for versioning.
 
-#### lib
+#### cache
 
-We use the `lib` directory (if necessary) to store code that is used in more than one location within the repository. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
+#### /release/
 
-The `lib` directory should be committed to the GitHub repository for versioning.
+The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
 
-#### data and results 
+Small files in `/release/` should be versioned with git(-lfs). Large files in `/release/` should be added to `.gitignore`.
 
-The `data` directory stores data that is downloaded from Google Drive (and other external data locations) or produced by code in `source/data`.
+Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
+ - `scons mode=dev` or
+ - do not `git add` the `/release/` subdirectory in an issues branch.
 
-The `results` directory stores large output that is produced by code in `source/analysis`.
-
-The `data` and `results` directories should not be commited to GitHub. Currently, time-stamps are used to version control these directories. Current protocol suggests that if `source/analysis` is run and saving output to `results`, it should save output in: 
-```
-results/analysis/#YEAR#MONTH#DAY:#HOUR#MINUTE#SECOND/
-```
-and each run is stored in a separate directory based on the time-stamp. The code from `source/analysis` should also be copied to this directory so we know what code produced the output. 
+Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a github tag with the issue branch name and uploading the current `/release/` folder to Drive/Dropbox.
 
 #### issues
 
-The `issues` directory is discussed on the Issues page of the Project management section in the RA manual.
+The `/issues/` directory is discussed on the Issues page of the Project management section in the RA manual.
 
-The `issues` directory should be committed to GitHub.
+The `/issues/` directory should NOT be committed to GitHub.
 
 
 ### Code libraries
@@ -111,18 +93,3 @@ git add .
 git commit -m "Initialised repository with the gslab-econ template."		
 git push		
 ```
-
-#### The large template
-
-The `large_template` branch of the `template` repository adds caching and releasing functionalities to the template. This extended template's features allow us to easily save stable releases to GitHub and Google Drive and to cache built content. Caching eliminates the necessity of conducting lengthy rebuilds in new clones; it can also prevent local data builds from becoming obsolete.
-
-The three main directories of the large template are:
-- The `build` directory, which is not committed and contains both the output of `source` directories and data retrieved from Google Drive. It holds what would be stored in the `output`, results, and `data` directories discussed above. 
-- The `source` directory, which is committed and contains the code that constructs or obtains the contents of `build`. It is like the `source` directory of the small template, but it should also contain the `lib` directory.
-- The `release` folder, which is committed and should only store files that we intend to use outside of the repository. Files that are released should be taken from the `build` folder.
-
-The large template should also host an `issues` directory.
-
-This [readme](https://github.com/gslab-econ/template/blob/large_template/README.md) outlines our workflow protocol for repositories based on the large template. 
-
-We can make repositories using the large template in the same way that we use the regular template to initialize new repositories.
