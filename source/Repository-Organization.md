@@ -7,9 +7,16 @@ All repositories should be self-contained. As such, the readme should include al
 
 #### /source/ and /build/
 
-The `source` and `build` directories typically have a parallel structure (i.e.., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
+ * The `source` and `build` directories typically have a parallel structure (i.e.., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
 
-All external data/files should be placed in `build/external` when downloaded. 
+ * All external data/files should be placed in `build/externals` when downloaded. 
+
+ * There are three primary methods of populating `build/externals` (in decreasing robustness):
+    * Download with a revision stable download method from data source (DropBox, Google Drive, SVN, etc.)
+    * Point to a locally synced version of data source and (optionally) check that it is up-to-date.
+    * Point to a local directory and the user must verify that the version is correct.
+
+ * `build/externals` is NOT cached (see below with regards to caching).
 
 #### /source/lib/
 
@@ -17,19 +24,21 @@ We use the `/source/lib/` directory (if necessary) to store code that is used in
 
 The `/source/lib/` directory should be committed to the GitHub repository for versioning.
 
-#### cache
+#### cache directory
+
+ * Scons allows users to point towards a [cache](http://scons.org/doc/2.0.1/HTML/scons-user/c4213.html) of already built targets. This is used to speed up builds when certain targets have long development times.
 
 #### /release/
 
-The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
+ * The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
 
-Small files in `/release/` should be versioned with git(-lfs). Large files in `/release/` should be added to `.gitignore`.
+ * Small files in `/release/` should be versioned with git(-lfs). Large files in `/release/` should be added to `.gitignore`.
 
-Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
- - `scons mode=dev` or
- - do not `git add` the `/release/` subdirectory in an issues branch.
+ * Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
+  - `scons mode=dev` or
+  - do not `git add` the `/release/` subdirectory in an issues branch.
 
-Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a github tag with the issue branch name and uploading the current `/release/` folder to Drive/Dropbox.
+ * Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a github tag with the issue branch name and uploading the current `/release/` folder to Drive/Dropbox.
 
 #### issues
 
