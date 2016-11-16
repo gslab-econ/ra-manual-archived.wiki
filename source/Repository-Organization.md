@@ -57,11 +57,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
  * We use a single master branch to store the most recent stable version of all packages in a code library. We create one development branch from the master branch to store modifications that will be included in the next release of a package. Each development branch should be named `development-packagename`. Upon merging from the development branch to the master branch, the final commit should be given an annotated tag following [semantic versioning](http://semver.org/) guidelines.
 
- * To edit the code in a package we create a new issue-specific branch from the development branch. The default name scheme is 
-```
-development-packagename-issue###
-```
-and follows GSLab conventions. Once the issue is resolved, we merge the issue specific branch back into the development branch, update the version, and await the next release. All code in the master and development branches should always run without errors. 
+ * To edit the code in a package we create a new issue-specific branch from the development branch. The default name scheme is `development-packagename-issue###` and follows GSLab conventions. Once the issue is resolved, we merge the issue specific branch back into the development branch, update the version, and await the next release. All code in the master and development branches should always run without errors. 
 
 
 ### Templates 
