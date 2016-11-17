@@ -16,7 +16,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
     * Point to a locally synced version of the data source and (optionally) check that it is up-to-date.
     * Point to a local directory; in this case, the user must verify that the local data's version is correct.
 
- * `build/externals` is NOT cached (see below with regards to caching).
+ * `build/externals` is not cached (see below with regards to caching).
 
 ### /source/lib/
 
