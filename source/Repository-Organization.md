@@ -9,14 +9,12 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
  * The `source` and `build` directories typically have a parallel structure (i.e.., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
 
- * All external data/files should be placed in `build/externals` when downloaded. 
+ * All external data/files should be placed in `build/externals` when downloaded. This `build/externals` directory is not cached (see below with regards to caching).
 
  * There are three primary methods of populating `build/externals` (in decreasing robustness):
     * Download the data from its source (DropBox, Google Drive, SVN, etc.) in a revision-stable manner.
     * Point to a locally synced version of the data source and (optionally) check that it is up-to-date.
     * Point to a local directory; in this case, the user must verify that the local data's version is correct.
-
- * `build/externals` is not cached (see below with regards to caching).
 
 ### /source/lib/
 
