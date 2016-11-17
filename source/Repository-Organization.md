@@ -36,7 +36,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
   - `scons mode=dev` or
   - do not `git add` the `/release/` subdirectory in an issues branch.
 
- * Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a github tag with the issue branch name and uploading the current `/release/` folder to Drive/Dropbox.
+ * Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a GitHub tag with the issue branch name and uploading the current `/release/` folder to Drive/Dropbox.
 
 ### /issues/
 
