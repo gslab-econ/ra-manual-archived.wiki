@@ -7,7 +7,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
 ### /source/ and /build/
 
- * The `source` and `build` directories typically have a parallel structure (i.e., a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
+ * The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to the `output` subdirectory in the same location). 
 
  * All external data/files should be placed in `build/externals` when downloaded. This `build/externals` directory is not cached (see below with regards to caching).
 
