@@ -3,7 +3,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
 ### readme.md
 
- * All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLAB standard build software or environment settings and all non-standard build software or environment settings. 
+ * All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLab standard build software or environment settings and all non-standard build software or environment settings. 
 
 ### /source/ and /build/
 
