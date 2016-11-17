@@ -12,9 +12,9 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
  * All external data/files should be placed in `build/externals` when downloaded. 
 
  * There are three primary methods of populating `build/externals` (in decreasing robustness):
-    * Download with a revision stable download method from data source (DropBox, Google Drive, SVN, etc.)
-    * Point to a locally synced version of data source and (optionally) check that it is up-to-date.
-    * Point to a local directory and the user must verify that the version is correct.
+    * Download the data from its source (DropBox, Google Drive, SVN, etc.) in a revision-stable manner.
+    * Point to a locally synced version of the data source and (optionally) check that it is up-to-date.
+    * Point to a local directory; in this case, the user must verify that the local data's version is correct.
 
  * `build/externals` is NOT cached (see below with regards to caching).
 
