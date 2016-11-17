@@ -40,7 +40,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
 ### /issues/
 
- * The `/issues/` directory is discussed on the Issues page of the Project management section in the RA manual.
+ * The `/issues/` directory is discussed on the Issues page of this manual's Project Management section.
 
  * The `/issues/` directory should NOT be committed to GitHub.
 
