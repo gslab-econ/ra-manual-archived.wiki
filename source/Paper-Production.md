@@ -157,7 +157,7 @@ Some general notes:
 
 ### Deliverables 
 
-  *  A list of plots for which you think there are contrast issues in black and white, along with suggested fixes. (If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant JIRA task illustrating the proposed alternative coloring.)
+  *  A list of plots for which you think there are contrast issues in black and white, along with suggested fixes. (If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring.)
 
 ## Task [REPLY]: Check claims in responses to editor and referees [R&Rs only]
 
