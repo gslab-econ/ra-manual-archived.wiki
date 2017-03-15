@@ -1,7 +1,7 @@
 
 Welcome to the GSLab! First, you should read the document [*Code and Data for the Social Sciences: A Practitioner's Guide*](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). We expect you to understand the principles it articulates and to apply them faithfully.
 
-We use a core set of tools in the lab. Please familiarize yourself with these tools. Helpful resources are listed below each tool. After you read this RA manual, we will assign you to a practice task that will give you hands-on experience with our basic tools and workflow. 
+We use a core set of tools in the lab. Please familiarize yourself with the ones on the list below and work through some of the linked resources. After you read this RA manual, we will assign you to a practice task that will give you hands-on experience with our basic tools and workflow. 
 
 Our task management system is *GitHub*. The fastest way to learn GitHub as a task management system is to look through the GitHub pages associated with different lab projects.
 
