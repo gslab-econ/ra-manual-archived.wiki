@@ -41,13 +41,13 @@ Let's assume `File B` is a target and `File A` is a source for some command. Lik
 To run:
 
   *  The entire directory:
-    *  In the root directory, type 'scons'. This should run everything that is flagged as being modified or with dependencies that have been modified.
+      *  In the root directory, type 'scons'. This should run everything that is flagged as being modified or with dependencies that have been modified.
   
   *  A single directory of targets:
-    * `scons output/data` will re-build the `output/data` folder if it is out of sync, without rebuilding other files.
+      * `scons output/data` will re-build the `output/data` folder if it is out of sync, without rebuilding other files.
  
   *  A single target file:
-    * `scons output/paper/paper.pdf` will re-run only the code needed to update `output/paper/paper.pdf` without rebuilding other files.
+      * `scons output/paper/paper.pdf` will re-run only the code needed to update `output/paper/paper.pdf` without rebuilding other files.
 
 Other principles:
 
