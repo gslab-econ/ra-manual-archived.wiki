@@ -30,11 +30,11 @@ Our primary build framework is *SCons*.
 We use *R* and *Stata* to analyze data. 
 
   *  R
-    *  [Software Carpentry: Analysis](http://swcarpentry.github.io/r-novice-gapminder/)
-    *  [Software Carpentry: Programming](http://swcarpentry.github.io/r-novice-inflammation/)
+      *  [Software Carpentry: Analysis](http://swcarpentry.github.io/r-novice-gapminder/)
+      *  [Software Carpentry: Programming](http://swcarpentry.github.io/r-novice-inflammation/)
 
   *  Stata
-    *  [UNC Population Center](http://www.cpc.unc.edu/research/tools/data_analysis/statatutorial)
-    *  [A Little Bit of Stata Programming Goes a Long Way](http://www.stata.com/meeting/11uk/baum.pdf)
-    *  An Introduction to Modern Econometrics Using Stata, hard copy
+      *  [UNC Population Center](http://www.cpc.unc.edu/research/tools/data_analysis/statatutorial)
+      *  [A Little Bit of Stata Programming Goes a Long Way](http://www.stata.com/meeting/11uk/baum.pdf)
+      *  An Introduction to Modern Econometrics Using Stata, hard copy
 
