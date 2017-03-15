@@ -51,33 +51,33 @@ Below is a list of the elements of your application that it will be useful for u
 
   *  *Intermediate Summary.* By September 15 of the year in which you are applying, please post to Evernote the following information so that we can provide feedback:
 
-    *  A spreadsheet listing the top 50 economics PhD programs along with an indication of whether you plan to apply to each program and any notes you have on the reasons for your decision. You can use the [US News and World Report](http://grad-schools.usnews.rankingsandreviews.com/best-graduate-schools/top-humanities-schools/economics-rankings) list as a starting point.
+      *  A spreadsheet listing the top 50 economics PhD programs along with an indication of whether you plan to apply to each program and any notes you have on the reasons for your decision. You can use the [US News and World Report](http://grad-schools.usnews.rankingsandreviews.com/best-graduate-schools/top-humanities-schools/economics-rankings) list as a starting point.
 
-    *  A draft of your personal/research statement.
+      *  A draft of your personal/research statement.
 
   *  *Final Summary.* By September 30 of the year in which you are applying, please post to Evernote the following information:
 
-    *  A list of the programs to which you are applying, along with the deadlines for recommendation letters for each program.
+      *  A list of the programs to which you are applying, along with the deadlines for recommendation letters for each program.
 
-    *  A list of people writing letters for you.
+      *  A list of people writing letters for you.
 
-    *  Final transcripts from undergraduate and any other courses you have taken.
+      *  Final transcripts from undergraduate and any other courses you have taken.
 
-    *  A draft of your personal statement and any other essay materials you will be submitting with your applications.
+      *  A draft of your personal statement and any other essay materials you will be submitting with your applications.
 
-    *  A draft of your CV.
+      *  A draft of your CV.
 
-    *  A list of what you see as your most impressive accomplishments in your RP work.
+      *  A list of what you see as your most impressive accomplishments in your RP work.
 
-    *  A list of the main things you think you’ve learned / main ways in which you’ve improved in your RP work.
+      *  A list of the main things you think you’ve learned / main ways in which you’ve improved in your RP work.
 
-    *  After you send us these materials, you should contact us to schedule a meeting so that we can have a final conversation about your application.
+      *  After you send us these materials, you should contact us to schedule a meeting so that we can have a final conversation about your application.
 
   *  *Ongoing.* After September 30 please keep us posted in real time on:
 
-    *  Any exam or course grades for courses in which you are enrolled in the fall quarter of the year in which you are applying.
+      *  Any exam or course grades for courses in which you are enrolled in the fall quarter of the year in which you are applying.
 
-    *  Any other new information that you think might be relevant for our letters.
+      *  Any other new information that you think might be relevant for our letters.
 
-    *  Any program decisions (acceptances/rejections) that you receive.
+      *  Any program decisions (acceptances/rejections) that you receive.
     
