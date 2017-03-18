@@ -33,9 +33,9 @@ Some general notes:
 
   *  Look at each out of date revision and either
 
-    *  Verify that updating the revision call does not affect any output files that are called by downstream directories in this project
+      *  Verify that updating the revision call does not affect any output files that are called by downstream directories in this project
 
-    *  Note which files called by downstream directories have changed and, if feasible, how they have changed
+      *  Note which files called by downstream directories have changed and, if feasible, how they have changed
 
   *  You should not check in any new directories. MG / JMS will look at the list of updates, decide which directories if any need to be re-run, and create tasks to re-run them as necessary
 
