@@ -200,6 +200,6 @@ Some general notes:
 
 ### Deliverables 
 
-  *  A list of all discrepancies between our original typeset manuscript as of the last submission to the journal and the galley proofs. Pay special attention to the formatting of tables, figures, and equations, as this is where most discrepancies tend to arise.
+  *  A single pdf document that lists all discrepancies between our original typeset manuscript as of the last submission to the journal and the galley proofs using Adobe Acrobat’s commenting tools. Pay special attention to the formatting of tables, figures, and equations, as these are where most discrepancies tend to arise.
 
-  *  A separate list of anything else that looks like a typo or error that you happen to come across. Note that you should be looking only for discrepancies with respect to the last submission, not doing any other form of proofreading. But if you do notice a probable error along the way it is best to flag it as it may still be possible to correct it.
+  *  In the same pdf document, also comment on anything else that looks like a typo or error that you happen to come across. Note that you should be looking only for discrepancies with respect to the last submission, not doing any other form of proofreading. But if you do notice a probable error along the way it is best to flag it as it may still be possible to correct it.
