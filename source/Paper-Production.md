@@ -77,6 +77,8 @@ Some general notes:
 
   *  Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things
 
+  *  This task does not extend to (if extant) the cover letter and referee replies.  
+
 ### Deliverables
 
   *  If you notice a recurring issue, let MG/JMS know immediately via comment thread, and provide examples in the thread. MG/JMS will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
@@ -168,9 +170,11 @@ Some general notes:
 
   *  Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
 
+  *  Conduct [[PROOF]](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies.
+
 ### Deliverables
 
-  *  A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
+  *  A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions and the results from the [PROOF] clearly marked using Adobe Acrobat’s commenting tools.
 
   *  A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
 
