@@ -174,9 +174,9 @@ Some general notes:
 
 ### Deliverables
 
-  *  A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions and the results from the [PROOF] clearly marked using Adobe Acrobat’s commenting tools.
+  *  A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
 
-  *  A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
+  *  A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
 
 ## Task [MATH]: Check theoretical claims in the paper
 
