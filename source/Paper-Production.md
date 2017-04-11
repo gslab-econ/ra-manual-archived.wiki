@@ -1,18 +1,33 @@
 
-Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RPs/RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable.
+Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RPs/RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task should have a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, MG/JMS should be consulted.
+
 Some general notes:
+
+  *  One or more RPs will be assigned to supervise production. The supervisor(s) is responsible for the creation and assignment of issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that gives the GitHub Issue number, task name, task lead, other assigness, status, and priority (if necesssary). This RA should create a "Supervise Production" task and create an associated `issueXXX_production` branch.
+
+  *  All subsequent production tasks, should branch off of the `issueXXX_production` branch following standard GSLab procedure and should be merged back into the `issueXXX_production` branch when completed.
+
+  *  Before merging the `issueXXX_production` branch into master, at least one RA should do a quick peer-review of the diff-logs on GitHub.
 
   *  References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally.
 
-  *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to MG/JMS. If we are working on a deadline, please also e-mail MG/JMS to indicate that the deliverable is ready.
-
-  *  PDF deliverables should all include the revision number of the draft that was reviewed, marked clearly at the top of the PDF.
+  *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to MG/JMS. If we are working on a deadline, please also e-mail MG/JMS to indicate that the deliverable is ready. Changes that MG/JMS do not need to review should be linked to via a GitHub commit link.
 
   *  For any task with multiple RPs and a single PDF deliverable, the task lead is responsible for pulling together comments from different RAs/RPs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
 
-  *  One or more RPs will be assigned to supervise production. The supervisor(s) is responsible for the creation and assignment of issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that gives the GitHub Issue number, task name, task lead, other assigness, status, and priority (if necesssary). 
+  *  For any task where there are clear typos or other errors to be made that you are 100 percent confident we would want to correct, the RAs should go ahead and implement these comments. 
+
+  *  RAs should only spend time making the final deliverable that MG/JMS will review clear and concise, it is not necessary to spend time making non-ATTENTION deliverables "pretty". 
+
+  *  An entire round of production should take no more than a week of work for 3-4 RAs. 
 
 ## Task [PRELIM]: Things to double-check in code & analysis
+
+### Work allocation
+
+  *  4 hours (1 RA)
+
+### Steps
   *  Bootstraps and simulations run with sufficiently high number of draws
 
   *  Quadrature accuracy set sufficiently high
@@ -23,27 +38,27 @@ Some general notes:
 
 ## Task [EXT]: Audit external calls
 
+### Work allocation
+
+  *  12 hours (1 RA)
+
 ### Goals
 
-  *  Confirm that results reported in paper would be unchanged if all externals calls were set at the head revision
+  *  Confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, SVN, etc. are pointed to the most recent version.
 
-### Steps 
-
-  *  Use repository mapping tool to output a list of any externals calls in the drafts directory or its dependent directories that are to out of date revisions (revisions X such that a more recent revision of the same file Y&gt;X exists)
-
-  *  Look at each out of date revision and either
-
-      *  Verify that updating the revision call does not affect any output files that are called by downstream directories in this project
-
-      *  Note which files called by downstream directories have changed and, if feasible, how they have changed
-
-  *  You should not check in any new directories. MG / JMS will look at the list of updates, decide which directories if any need to be re-run, and create tasks to re-run them as necessary
+  *  Confirm that scons run is up to date and sources/targets are defined appropriately.
 
 ### Deliverables 
 
-  *  An Excel spreadsheet listing all externals calls, with notes on which calls are out of date and which files called by downstream directories are affected
+  * A list of any external calls out of date and would impact the results.
+
+  * A list of any source/targets specified incorrectly and any directories that need to be re-run via scons.
 
 ## Task [REF]: Check/update references
+
+### Work allocation
+
+  *  8 hours (1 RA)
 
 ### Goals  
 
@@ -64,6 +79,10 @@ Some general notes:
   *  A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by MG/JMS.
 
 ## Task [PROOF]: Proofread spelling, grammar, table references, math, etc. 
+
+### Work allocation
+
+  *  16 hours each (2 RAs)
 
 ### Goals 
 
@@ -86,6 +105,10 @@ Some general notes:
   *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by MG/JMS per the preceding.
 
 ## Task [FACT]: Check all factual claims made in the paper 
+
+### Work allocation
+
+  *  6 hours each (2 RAs)
 
 ### Goals 
 
@@ -111,6 +134,10 @@ Some general notes:
 
 ## Task [DEF]: Check sample and variable definitions 
 
+### Work allocation
+
+  *  8 hours (1 RA)
+
 ### Goals
 
   *  Main statements made in paper about definitions of samples and variables are consistent with code.
@@ -123,6 +150,10 @@ Some general notes:
 
 ## Task [SOURCE]: Check Acknowledgment of Sources 
 
+### Work allocation
+   
+  *  4 hours (1 RA)
+
 ### Goals 
 
   *  Data sources are acknowledged in a manner consistent with our agreement with the data provider.
@@ -134,6 +165,10 @@ Some general notes:
   *  Data sources and user agreements should be clearly indicated in the documentation for the raw data in the repository. The raw data directory should be updated if this is not the case.
 
 ## Task [THANK]: Check acknowledgment of comments and funding
+
+### Work allocation
+
+  *  4 hours (1 RA)
 
 ### Goals 
 
@@ -153,6 +188,10 @@ Some general notes:
 
 ## Task [PLOT]: Check printing of plots in black and white 
 
+### Work allocation
+
+  *  8 hours (1 RA)
+
 ### Goals 
 
   *  Color plots print well in black and white; markers are sufficiently distinct
@@ -163,6 +202,9 @@ Some general notes:
 
 ## Task [REPLY]: Check claims in responses to editor and referees [R&Rs only]
 
+### Work allocation
+
+  *  8 hours each (2 RAs)
 
 ### Goals
 
@@ -180,9 +222,15 @@ Some general notes:
 
 ## Task [MATH]: Check theoretical claims in the paper
 
+### Work allocation
+
+  *  8 hours each (2 RAs)
+
 ### Goals 
 
   *  All nontrivial mathematical claims in the paper are documented.
+
+  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope of the task.
 
 ### Deliverables 
 
@@ -191,6 +239,10 @@ Some general notes:
   *  A version of claims.pdf with comments noting, for each claim, either (i) a place it is referenced in the paper or online appendix, or (ii) that the claim does not appear to be referenced.
 
 ## Task [GALLEY]: Checking galley proofs 
+
+### Work allocation
+
+   *  Consult MG/JMS. 
 
 ### Goals 
 
