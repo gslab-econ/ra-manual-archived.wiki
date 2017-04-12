@@ -1,25 +1,25 @@
 
-Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RPs/RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task should have a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, MG/JMS should be consulted.
+Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, MG/JMS should be consulted.
 
 Some general notes:
 
-  *  One or more RPs will be assigned to supervise production. The supervisor(s) is responsible for the creation and assignment of issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that gives the GitHub Issue number, task name, task lead, other assigness, status, and priority (if necesssary). This RA should create a "Supervise Production" task and create an associated `issueXXX_production` branch.
+  *  One or more RAs will be assigned to supervise production. It is the responsibility of the supervisor(s) to create a "Supervise Production" issue and an associated `issueXXX_production` branch. The supervisor(s) should also create and assign issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that lists the GitHub Issue number, task name, task lead, other assignees, status, and priority (if necessary). This RA should create a "Supervise Production" task and create an associated
 
-  *  All subsequent production tasks, should branch off of the `issueXXX_production` branch following standard GSLab procedure and should be merged back into the `issueXXX_production` branch when completed.
+  *  All subsequent production tasks should branch off of the `issueXXX_production` branch following standard GSLab procedure and should be merged back into the `issueXXX_production` branch when completed.
 
   *  Before merging the `issueXXX_production` branch into master, at least one RA should do a quick peer-review of the diff-logs on GitHub.
 
-  *  References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally.
+  *  References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
 
   *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to MG/JMS. If we are working on a deadline, please also e-mail MG/JMS to indicate that the deliverable is ready. Changes that MG/JMS do not need to review should be linked to via a GitHub commit link.
 
   *  For any task with multiple RPs and a single PDF deliverable, the task lead is responsible for pulling together comments from different RAs/RPs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
 
-  *  For any task where there are clear typos or other errors to be made that you are 100 percent confident we would want to correct, the RAs should go ahead and implement these comments. 
+  *  For any task where there are clear typos or other errors to be made that you are 100 percent confident we would want to correct, the RAs should coordinate and implement these comments without asking MG/JMS for review. 
 
-  *  RAs should only spend time making the final deliverable that MG/JMS will review clear and concise, it is not necessary to spend time making non-ATTENTION deliverables "pretty". 
+  *  RAs should only spend time making the final deliverable that MG/JMS will review clear and concise. Documents circulated only among RAs should not be made "pretty."
 
-  *  An entire round of production should take no more than a week of work for 3-4 RAs. 
+  *  An entire round of production should take no more than one week of work for 3-4 RAs. 
 
 ## Task [PRELIM]: Things to double-check in code & analysis
 
@@ -44,13 +44,13 @@ Some general notes:
 
 ### Goals
 
-  *  Confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, SVN, etc. are pointed to the most recent version.
+  *  Confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, etc. are pointed to the most recent version.
 
   *  Confirm that scons run is up to date and sources/targets are defined appropriately.
 
 ### Deliverables 
 
-  * A list of any external calls out of date and would impact the results.
+  * A list of any external calls that are out of date and would impact the results.
 
   * A list of any source/targets specified incorrectly and any directories that need to be re-run via scons.
 
@@ -230,7 +230,7 @@ Some general notes:
 
   *  All nontrivial mathematical claims in the paper are documented.
 
-  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope of the task.
+  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope.
 
 ### Deliverables 
 
