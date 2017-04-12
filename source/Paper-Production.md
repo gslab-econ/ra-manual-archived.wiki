@@ -3,7 +3,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 Some general notes:
 
-  *  One or more RAs will be assigned to supervise production. It is the responsibility of the supervisor(s) to create a "Supervise Production" issue and an associated `issueXXX_production` branch. The supervisor(s) should also create and assign issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that lists the GitHub Issue number, task name, task lead, other assignees, status, and priority (if necessary). This RA should create a "Supervise Production" task and create an associated
+  *  One or more RAs will be assigned to supervise production. It is the responsibility of the supervisor(s) to create a "Supervise Production" issue and an associated `issueXXX_production` branch. The supervisor(s) should also create and assign issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that lists the GitHub Issue number, task name, task lead, other assignees, status, and priority (if necessary). 
 
   *  All subsequent production tasks should branch off of the `issueXXX_production` branch following standard GSLab procedure and should be merged back into the `issueXXX_production` branch when completed.
 
