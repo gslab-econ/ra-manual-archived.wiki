@@ -56,7 +56,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   *  Ensure that the deliverable meets our standards as outlined above
   *  Submit a pull request to merge the issue-specific branch into the master branch.
       * Pull requests should be titled as follows: "Pull request for #[ORIGINAL ISSUE NO]: [ORIGINAL ISSUE TITLE]"
-  *  Close the task's GitHub issue after posting a comment referencing the pull request (e.g. "Tread continues in this pull request", with "this pull request" providing a hyperlink to the pull request).
+  *  Close the task's GitHub issue after posting a comment in its thread referencing the pull request (e.g. "Tread continues in this pull request", with "this pull request" providing a hyperlink to the pull request).
   *  '@' reference another member of the lab to peer review the pull request. This '@' reference should be made in the pull request and should note the original issue.
  
  *  When the peer reviewer certifies the task output, the assignee should:
