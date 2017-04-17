@@ -67,16 +67,16 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 ### Peer review:
 
 *  The job of the peer reviewer is to verify that:
-  *  The deliverable is clear, complete, and conforms to the standards above
-  *  Files committed to the repository conform to our organizational and code style rules 
-  *  Empirical and theoretical results are clear and appear correct
+   *  The deliverable is clear, complete, and conforms to the standards above
+   *  Files committed to the repository conform to our organizational and code style rules 
+   *  Empirical and theoretical results are clear and appear correct
 
 * When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check.
 
 * It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
     
 *  All peer review comments should be made on the pull request itself, not on the original issue. 
-  *  Revision to the files shall be made in the same branch (eg., `issue###-brief_description`). The pull request will automatically track changes made in the branch.
+   *  Revision to the files shall be made in the same branch (eg., `issue###-brief_description`). The pull request will automatically track changes made in the branch.
 
 ###  Prioritizing work:
 
