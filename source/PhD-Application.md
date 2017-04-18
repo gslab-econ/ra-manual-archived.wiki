@@ -47,7 +47,6 @@ After the meeting, please post to our shared Evernote notebook a brief summary o
 
 Below is a list of the elements of your application that it will be useful for us to know about. Adhering to the deadlines below will allow us to write the strongest possible letter for you and to give you informed and timely advice on other aspects of your application. Ultimately, of course, it is your application, and (with the exception of deadlines for recommendation letters) you are free to ignore these suggestions.
 
-  *  *Administrative Support.* It is possible we may be able to provide some administrative support for you in the application process. Please contact us in August of the year in which you are applying to discuss this.
 
   *  *Intermediate Summary.* By September 15 of the year in which you are applying, please post to Evernote the following information so that we can provide feedback:
 
