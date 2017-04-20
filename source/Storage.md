@@ -21,52 +21,36 @@ All non-diffable files should be added to the git-lfs tracking (e.g., `git lfs t
 The total size of the files within the regular GitHub storage should not exceed 1 GB per repository (including version history). The total size of a repository, including all files in LFS and their version history, should not exceed 5 GB. If a repository uses input or produces output that is larger than this, the large input or output files should be stored separately.
 
  
-#### Google Drive 
+#### Dropbox
 
-We use Google Drive to store large raw and intermediate data files. Raw data files should be changed infrequently, if ever.
+We use Dropbox to store large raw and intermediate data files and [`rclone`](https://rclone.org/) to access them. Raw data files should be changed infrequently, if ever. 
 
+##### Basic structure
 
-##### Basic Workflow 
+We use the `gslab_data` directory as our primary storage location. Two subdirectories, `raw` and `intermediate` are used for raw and intermediate files. New subdirectories added to `raw` should have the following structure
 
-* Use `gdrive about` to log in your Google Drive account.
-
-Download: 
-* `gdrive list -q "name contains ' ' "` to search for the fileID of desired file/directory 
-* `gdrive (sync) download ` to download the specific file/directory to the current location (use `sync download` to download directory to directory since `download` will download everything rather than only the new files)
-
-Upload: 
-* `gdrive mkdir` to create new subdirectory that will contain the uploaded data
-* `gdrive (sync) upload -p ` to upload the file to the parent directory 
-* follow the instructions in the permission control section
-
-##### Permission Control
-
-*  The default permission for raw-data directory is **can edit** so that all shared members can add new subdirectories into this folder.
-*  Set the stable subdirectories to be **can view**.
-*  After uploading data to the new directory, set everyone's permission to be **can view** (including yourself) for that directory and transfer the ownership to MG (you can either transfer ownership using drive itself or [this tool](https://script.google.com/a/macros/carleton.edu/s/AKfycbyyt6S3zgzhDgE_uYwVovtCnreBCjcEbrDz46jmHjErj8r8Mxzv/exec))
-*  To edit a stable directory, MG will need to change the permission of that directory from **can view** to **can edit**. Note that all subdirectories of that directory will inherit such change.   
-
-###### Note
-
-* The permission levels from high to low are: **owner**, **edit**, **view**.  When you change yourself to a lower level, you can't go back to the higher level without getting permission from someone at the higher level. 
-
-##### Revision 
-
-`gdrive` does not support revision very well. We will not add setting revision into workflow for now. For more information, one can check on this [summary](https://github.com/gslab-econ/admin/blob/dfe866d5dee62b2a493d2834d9efb31c8bc4f20f/issues/10/admin-10.md). 
-
-##### Subdirectory structure 
-
-Adding a new subdirectory for raw-data should follow the following structure: 
 ```
 raw-data
 ├── new subdirectory
+│   ├── code 
 │   ├── data 
 │   ├── orig 
 |   └── readme
 └── stable subdirectory
 ```
 
+When we produce or receive data, we store it as-is in the `orig` directory and perform no direct edits. Scripts to clean the data in `orig` are stored in `code`; they should be especially light and easy to understand. The output from the cleaning scripts is stored in `data` for use as an input in further analysis or formatting. If no cleaning is necessary, the `code` and `data` directories should not be created. The readme should be a markdown or text file that briefly describes the contents of `orig` and how it was acquired, the outputs stored in `data`, and the cleaning steps taken in `code`. Detailed information not suitable for a readme can be provided in a `docs` subdirectory.   
 
+We also use a `Temporary file share` to pass large temporary files and directories between one another when nececssary. Nothing in this directory should be considered stable by default.
 
+##### Permission control
 
+*  The default permission for the `gslab_data`, `raw`, and `intermediate` directories is *can edit* so that all shared members can add new subdirectories in this folder.
+*  Set stable subdirectories to *can view*.
+*  To edit a stable directory, an administrator (MG, JMS, or an RA with admin responsibilities)  will need to change the permission of that directory from **can view** to **can edit**. Note that all subdirectories of that directory will inherit such change.   
 
+##### Storage and revisions 
+
+We have theoretically unlimited potential storage on Dropbox, but our capacity at any point in time is limited. Before adding new assets, check that they will not exceed the cap. If they will exceed the cap—or if we seem to be running low on storage space—contact MG.    
+
+Dropbox supports unlimited version history for all files, unless the history is explicitly deleted. We should always use the most up-to-date version of each file. If there is an error with the most recent version, it should be fixed (possibly using the version history). 
