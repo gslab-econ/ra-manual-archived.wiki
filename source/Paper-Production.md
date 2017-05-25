@@ -182,7 +182,7 @@ Some general notes:
 
   *  Notes:
 
-     *  Confluence will list comments from seminars, e-mails and conversations.
+     *  Project Wiki will list comments from seminars, e-mails and conversations.
 
       *  Getting a list of funding sources is harder but a good place to start is acknowledgments on other recent papers. You can also ask MG/JMS if NSF or other ongoing funding sources should be added.
 
