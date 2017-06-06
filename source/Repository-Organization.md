@@ -44,7 +44,7 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
 
 ### Code libraries
 
- * Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, `gslab_stata`, and `gslab_latex`. Of these, `gslab_r`, `gslab_python`, and `gslab_latex` are public.
+ * Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, `gslab_stata`, and `mtheme`. 
 
  * It is important that our code libraries maintain stable and usable code because it may be drawn on by any user at any time. We accomplish this by following a standard set of conventions. 
 
