@@ -24,6 +24,7 @@
   *  [PhD Application](https://github.com/gslab-econ/ra-manual/wiki/PhD-Application)
   *  Appendix A: Style Guides
       *  [Paper Drafts](https://github.com/gslab-econ/ra-manual/wiki/Paper-Drafts)
+      *  [Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization)
       *  [R](https://github.com/gslab-econ/ra-manual/wiki/R)
       *  [Python](https://github.com/gslab-econ/ra-manual/wiki/Python)
       *  [Stata](https://github.com/gslab-econ/ra-manual/wiki/Stata)
