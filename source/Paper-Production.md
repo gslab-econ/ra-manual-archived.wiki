@@ -195,6 +195,7 @@ Some general notes:
 ### Goals 
 
   *  Color plots print well in black and white; markers are sufficiently distinct
+  *  Plots follow the guidelines in [Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization).
 
 ### Deliverables 
 
