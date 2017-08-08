@@ -33,8 +33,8 @@ Our standard repository template can be found at https://github.com/gslab-econ/t
  * Small files in `/release/` should be versioned with git(-lfs). Large files in `/release/` should be added to `.gitignore`.
 
  * Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
-  - `scons mode=dev` or
-  - do not `git add` the `/release/` subdirectory in an issues branch.
+    * `scons mode=dev` or
+    * do not `git add` the `/release/` subdirectory in an issues branch.
 
  * Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a GitHub tag with the issue branch's name and uploading the current `/release/` folder to Drive/Dropbox.
 
