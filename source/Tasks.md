@@ -26,7 +26,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 *  The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue###-brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
 
-     * Additional branches can be made off of the main `issue###-brief_description` branch. These sub-issue branches should be merged into the main `issue###-brief_description` branch, not into the `master` branch.
+     * Additional branches can be made off of the main `issue###_brief_description` branch (note underscores, not hyphens). These sub-issue branches should be merged into the main `issue###_brief_description` branch, not into the `master` branch.
 
 *  Changes to the basic goals of a task should be reflected in the task description. Such changes should be rare. If a task has changed completely, it should be closed and replaced with a new task. 
 
@@ -44,7 +44,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 *  If you have an important interaction about a task outside of GitHub -- in person, over IM, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached. 
   
-*  Any link in a comment or the `/issues/###-brief_description/*` markdown file to other files in the repo should link to the file at a specific commit (see [here](https://help.github.com/articles/getting-permanent-links-to-files/) for details).
+*  Any link in a comment or the `/issues/###_brief_description/*` markdown file to other files in the repo should link to the file at a specific commit (see [here](https://help.github.com/articles/getting-permanent-links-to-files/) for details).
 
 *  Any link within an issue to another issue should be hyperlinked using the '#' reference. E.g., #123. Links to issues within the markdown files should also be hyperlinked manually using the same format.
 
@@ -61,8 +61,8 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
  
  * When the peer reviewer certifies the task output, the assignee should:
    * Use a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/) to merge the issue-specific branch into the master branch.
-   * Leave a comment in the task's original GitHub issue with a link to the pull request and a summary of the task or a commit-stable link to the `/issues/###-brief_description/*` output file (or subdirectory) as the final comment.
-   * Delete the `issue###-brief_description` branch
+   * Leave a comment in the task's original GitHub issue with a link to the pull request and a summary of the task or a commit-stable link to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
+   * Delete the `issue###_brief_description` branch
       
 ### Peer review:
 
@@ -76,7 +76,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
     
 *  All peer review comments should be made on the pull request itself, not on the original issue. 
-   *  Revision to the files shall be made in the same branch (eg., `issue###-brief_description`). The pull request will automatically track changes made in the branch.
+   *  Revision to the files shall be made in the same branch (eg., `issue###_brief_description`). The pull request will automatically track changes made in the branch.
 
 ###  Prioritizing work:
 
