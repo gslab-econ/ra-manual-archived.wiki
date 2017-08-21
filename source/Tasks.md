@@ -24,7 +24,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 	
 *  If MG or JMS assigns you to do something by e-mail or in a face-to-face meeting, you are responsible for recording this in a GitHub issue. This should be your first step after the meeting so we don't lose track of tasks.
 
-*  The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue###-brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
+*  The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue###_brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
 
      * Additional branches can be made off of the main `issue###_brief_description` branch (note underscores, not hyphens). These sub-issue branches should be merged into the main `issue###_brief_description` branch, not into the `master` branch.
 
