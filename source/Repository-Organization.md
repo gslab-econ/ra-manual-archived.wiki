@@ -1,6 +1,10 @@
 
 Our standard repository template can be found at https://github.com/gslab-econ/template. 
 
+### repo naming convention
+
+New repository should be named using lowercase alphabet and underscores (no hyphens).
+
 ### readme.md
 
  * All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLab standard build software or environment settings and all non-standard build software or environment settings. 
