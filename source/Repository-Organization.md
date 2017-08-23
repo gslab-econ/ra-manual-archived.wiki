@@ -34,7 +34,7 @@ New repository should be named using lowercase alphabet and underscores (no hyph
 
  * The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
 
- * Small files in `/release/` should be versioned with git(-lfs). Large files in `/release/` should be added to `.gitignore`.
+ * Large files should be put into `/release/lg/`, where they will not be versioned. Small files should be put in `/release/` or subfolders and versioned with git(-lfs).
 
  * Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
     * `scons mode=dev` or
