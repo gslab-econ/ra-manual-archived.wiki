@@ -64,7 +64,7 @@ A `provenance` file should always exist in `data` for a sub-directory in `raw`. 
 - A summary of the directory information, including the size, the total number of files, the last modification time, and the [checksum](https://en.wikipedia.org/wiki/Checksum) of the whole directory.
 - A copy of the `README`
 - A summary of the information for each file in the directory with an upper limit on the number of files. The information should include the file name, the size, the last modification time, and the checksum of each file.
-- `provenance` files for all external resources are appended to 
+- `provenance` files for all external resources are appended to the sub-directory's `provenance` file.
 
 ##### Permission control
 
