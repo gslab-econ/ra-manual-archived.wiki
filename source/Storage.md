@@ -30,7 +30,7 @@ We use Dropbox to store large raw and intermediate data files and [`rclone`](htt
 We use the `gslab_data` directory as our primary storage location. Two subdirectories, `raw` and `intermediate` are used for raw and intermediate files. New subdirectories added to `raw` should have the following top-level structure
 
 ```
-raw-data
+raw
 ├── new subdirectory
 │   ├── orig
 │   ├── data
@@ -39,26 +39,26 @@ raw-data
 │   └── README
 └── stable subdirectory
 ```
-- `/orig/` stores the original dataset that needs some clean. No edits should be performed on the dataset in `/orig/`.
-- `/data/` stores the original dataset that does not need clean, or the cleaned dataset from `/orig/`, together with a provenance file that records the status of this directory.
-- `/source/` contains an optional cleaning script that involves some clean steps light and easy to understand, and a `make.py` that executes the cleaning script and produces the provenance for `/data/`. The cleaned dataset and the provenance should be sent to `/data/`. If no clean step is needed, `make.py` only produces the provenance.
-- `/docs/` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a `README`. If no such files or information exist, this directory can be absence.
+- `orig` stores the original dataset that needs some clean. No edits should be performed on the dataset in `orig`.
+- `data` stores the original dataset that does not need clean, or the cleaned dataset from `orig`, together with a [provenance](https://github.com/gslab-econ/ra-manual/wiki/Storage#provenance) file that records the status of this directory.
+- `source` contains an optional cleaning script that involves some clean steps light and easy to understand, and a `make.py` that executes the cleaning script and produces the provenance for `data`. The cleaned dataset and the provenance should be sent to `data`. If no clean step is needed, `make.py` only produces the provenance.
+- `docs` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a [`README`](https://github.com/gslab-econ/ra-manual/wiki/Storage#readme). If no such files or information exist, this directory can be absence.
 
-The minimum structure would be `/data/`, `/source/`, and `README`, when no cleaning is needed and no additional documentation exists. Any further clean and analysis should pull things in `/data/`, in particular should include the provenance together with the dataset.
+The minimum structure would be `data`, `source`, and `README`, when no cleaning is needed and no additional documentation exists. Any further clean and analysis should pull things in `data`, in particular should include the provenance together with the dataset.
 
 We also use a `Temporary file share` to pass large temporary files and directories between one another when nececssary. Nothing in this directory should be considered stable by default.
 
 ##### README
 
-A `README` should always exist at the top level for any sub-directory in `/raw/` that contains the following information:
+A `README` should always exist at the top level for any sub-directory in `raw` that contains the following information:
 - Overview: A one-sentence description of the dataset.
-- Description: A detailed description of the contents of `/orig/` and `/data/`, and what changes the cleaning step makes, if any.
+- Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes, if any.
 - Source: A description of when, where, how and by whom the dataset are obtained. The goal is that anyone who follows the instruction exactly and has the right access should be able to obtain the dataset.
 - Notes: Other related notes not falling into the above category.
 
 ##### Provenance
 
-A `provenance` should always exist in `/data/` for any sub-directory in `/raw/` that contains the following information:
+A `provenance` should always exist in `data` for any sub-directory in `raw` that contains the following information:
 
 - A GSLab signature and the name of the directory.
 - A summary of the directory information, including the size, the total number of files, the last modification time, and the [checksum](https://en.wikipedia.org/wiki/Checksum) of the whole directory.
@@ -75,4 +75,12 @@ A `provenance` should always exist in `/data/` for any sub-directory in `/raw/` 
 
 We have theoretically unlimited potential storage on Dropbox, but our capacity at any point in time is limited. Before adding new assets, check that they will not exceed the cap. If they will exceed the cap—or if we seem to be running low on storage space—contact MG.    
 
-Dropbox supports unlimited version history for all files, unless the history is explicitly deleted. We should always use the most up-to-date version of each file. If there is an error with the most recent version, it should be fixed (possibly using the version history). 
+Dropbox supports unlimited version history for all files, unless the history is explicitly deleted. We should always use the most up-to-date version of each file. If there is an error with the most recent version, it should be fixed (possibly using the version history).
+
+#### Data transfer
+
+When we want to call externals files whose paths are user-specific, we store the local path to the external files in a [YAML](https://en.wikipedia.org/wiki/YAML) file, which can be loaded by most softwares. An example is
+```
+raw: /Users/Example_User/Dropbox/gslab_data/raw/data
+derived: /Users/Example_User/Dropbox/gslab_data/derived/data
+```
