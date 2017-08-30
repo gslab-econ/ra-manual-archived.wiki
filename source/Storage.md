@@ -39,31 +39,32 @@ raw
 │   └── README
 └── stable subdirectory
 ```
-- `orig` stores the original dataset that needs some clean. No edits should be performed on the dataset in `orig`.
-- `data` stores the original dataset that does not need clean, or the cleaned dataset from `orig`, together with a [provenance](https://github.com/gslab-econ/ra-manual/wiki/Storage#provenance) file that records the status of this directory.
-- `source` contains an optional cleaning script that involves some clean steps light and easy to understand, and a `make.py` that executes the cleaning script and produces the provenance for `data`. The cleaned dataset and the provenance should be sent to `data`. If no clean step is needed, `make.py` only produces the provenance.
-- `docs` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a [`README`](https://github.com/gslab-econ/ra-manual/wiki/Storage#readme). If no such files or information exist, this directory can be absence.
+- `orig` stores the original dataset that needs cleaning. No edits should be made to the dataset in `orig` prior to storing.
+- `data` stores the original dataset that does not need cleaning, or the cleaned dataset from `orig`, together with a [`provenance`](https://github.com/gslab-econ/ra-manual/wiki/Storage#provenance) file that records the status of this directory.
+- `source` contains an optional cleaning script that involves some light cleaning steps and a `make.py` that executes the cleaning script and produces the `provenance` for `data`. The cleaned dataset and the `provenance` should be sent to `data`. If no clean step is needed, `make.py` only produces the `provenance`.
+- `docs` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a [`README`](https://github.com/gslab-econ/ra-manual/wiki/Storage#readme). If no such files or information exist, this directory can be omitted.
 
-The minimum structure would be `data`, `source`, and `README`, when no cleaning is needed and no additional documentation exists. Any further clean and analysis should pull things in `data`, in particular should include the provenance together with the dataset.
+The minimum structure would be `data`, `source`, and `README`, when no cleaning is needed and no additional documentation exists. Any further clean and analysis should be in a different repository (Git-versioned), pulling things from `data`. This pull should include the `provenance` file together with the dataset.
 
 We also use a `Temporary file share` to pass large temporary files and directories between one another when nececssary. Nothing in this directory should be considered stable by default.
 
 ##### README
 
-A `README` should always exist at the top level for any sub-directory in `raw` that contains the following information:
+A `README` should always exist at the top level for a sub-directory in `raw`. It contains the following information:
 - Overview: A one-sentence description of the dataset.
-- Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes, if any.
+- Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
 - Source: A description of when, where, how and by whom the dataset are obtained. The goal is that anyone who follows the instruction exactly and has the right access should be able to obtain the dataset.
 - Notes: Other related notes not falling into the above category.
 
 ##### Provenance
 
-A `provenance` should always exist in `data` for any sub-directory in `raw` that contains the following information:
+A `provenance` file should always exist in `data` for a sub-directory in `raw`. As created by `gslab_scons.print_provenance()`, it contains the following information:
 
 - A GSLab signature and the name of the directory.
 - A summary of the directory information, including the size, the total number of files, the last modification time, and the [checksum](https://en.wikipedia.org/wiki/Checksum) of the whole directory.
 - A copy of the `README`
 - A summary of the information for each file in the directory with an upper limit on the number of files. The information should include the file name, the size, the last modification time, and the checksum of each file.
+- `provenance` files for all external resources are appended to 
 
 ##### Permission control
 
