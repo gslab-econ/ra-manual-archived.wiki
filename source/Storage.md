@@ -27,27 +27,49 @@ We use Dropbox to store large raw and intermediate data files and [`rclone`](htt
 
 ##### Basic structure
 
-We use the `gslab_data` directory as our primary storage location. Two subdirectories, `raw` and `intermediate` are used for raw and intermediate files. New subdirectories added to `raw` should have the following structure
+We use the `gslab_data` directory as our primary storage location. Two subdirectories, `raw` and `intermediate` are used for raw and intermediate files. New subdirectories added to `raw` should have the following top-level structure
 
 ```
 raw-data
 ├── new subdirectory
-│   ├── code 
-│   ├── data 
-│   ├── orig 
-|   └── readme
+│   ├── orig
+│   ├── data
+│   ├── source
+│   ├── docs
+│   └── README
 └── stable subdirectory
 ```
+- `/orig/` stores the original dataset that needs some clean. No edits should be performed on the dataset in `/orig/`.
+- `/data/` stores the original dataset that does not need clean, or the cleaned dataset from `/orig/`, together with a provenance file that records the status of this directory.
+- `/source/` contains an optional cleaning script that involves some clean steps light and easy to understand, and a `make.py` that executes the cleaning script and produces the provenance for `/data/`. The cleaned dataset and the provenance should be sent to `/data/`. If no clean step is needed, `make.py` only produces the provenance.
+- `/docs/` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a `README`. If no such files or information exist, this directory can be absence.
 
-When we produce or receive data, we store it as-is in the `orig` directory and perform no direct edits. Scripts to clean the data in `orig` are stored in `code`; they should be especially light and easy to understand. The output from the cleaning scripts is stored in `data` for use as an input in further analysis or formatting. If no cleaning is necessary, the `code` and `data` directories should not be created. The readme should be a markdown or text file that briefly describes the contents of `orig` and how it was acquired, the outputs stored in `data`, and the cleaning steps taken in `code`. Detailed information not suitable for a readme can be provided in a `docs` subdirectory.   
+The minimum structure would be `/data/`, `/source/`, and `README`, when no cleaning is needed and no additional documentation exists. Any further clean and analysis should pull things in `/data/`, in particular should include the provenance together with the dataset.
 
 We also use a `Temporary file share` to pass large temporary files and directories between one another when nececssary. Nothing in this directory should be considered stable by default.
+
+##### README
+
+A `README` should always exist at the top level for any sub-directory in `/raw/` that contains the following information:
+- Overview: A one-sentence description of the dataset.
+- Description: A detailed description of the contents of `/orig/` and `/data/`, and what changes the cleaning step makes, if any.
+- Source: A description of when, where, how and by whom the dataset are obtained. The goal is that anyone who follows the instruction exactly and has the right access should be able to obtain the dataset.
+- Notes: Other related notes not falling into the above category.
+
+##### Provenance
+
+A `provenance` should always exist in `/data/` for any sub-directory in `/raw/` that contains the following information:
+
+- A GSLab signature and the name of the directory.
+- A summary of the directory information, including the size, the total number of files, the last modification time, and the [checksum](https://en.wikipedia.org/wiki/Checksum) of the whole directory.
+- A copy of the `README`
+- A summary of the information for each file in the directory with an upper limit on the number of files. The information should include the file name, the size, the last modification time, and the checksum of each file.
 
 ##### Permission control
 
 *  The default permission for the `gslab_data`, `raw`, and `intermediate` directories is *can edit* so that all shared members can add new subdirectories in this folder.
 *  Set stable subdirectories to *can view*.
-*  To edit a stable directory, an administrator (MG, JMS, or an RA with admin responsibilities)  will need to change the permission of that directory from **can view** to **can edit**. Note that all subdirectories of that directory will inherit such change.   
+*  To edit a stable directory, an administrator (MG, JMS, or an RA with admin responsibilities)  will need to change the permission of that directory from **can view** to **can edit**. Note that all subdirectories of that directory will inherit such change.
 
 ##### Storage and revisions 
 
