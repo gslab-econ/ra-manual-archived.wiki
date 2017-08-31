@@ -52,7 +52,7 @@ my_function(x, y, z)
 rather than
 
 ```{.R}
-my_function(x,y,z).
+my_function(x,y,z)
 ```
 
 By default, use this form for braces defining blocks of code
