@@ -1,9 +1,9 @@
 
 Our standard repository template can be found at https://github.com/gslab-econ/template. 
 
-### repo naming convention
+### Naming convention
 
-New repository should be named using lowercase alphabet and underscores (no hyphens).
+New repositories, data directories, etc. should be named using the lowercase alphabet and underscores (no hyphens). 
 
 ### readme.md
 
