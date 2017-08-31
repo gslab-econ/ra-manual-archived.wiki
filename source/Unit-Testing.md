@@ -1,5 +1,5 @@
 
-Every code library in /lib/ should have test scripts for all its functions. If a derived or analysis directory includes functions that are generalized to be used outside of a single script (e.g., an .ado file called by multiple .do files), it may be a good idea to include a test script for these functions too.
+Every code library in /lib/ or a GitHub repository should have test scripts for all its functions. If a derived or analysis directory includes functions that are generalized to be used outside of a single script (e.g., an .ado file called by multiple .do files), it may be a good idea to include a test script for these functions too.
 
 The key lines of tests scripts should be written in the form of assert commands. To make the code as reasonable as possible, and to allow the code to handle failed tests without breaking, we use testing libraries. In Stata, we use the commands testgood.ado and testbad.ado in `/lib/stata/gslab_misc/`. In Matlab, we use the xunit testing library stored at `/lib/third_party/matlab_xunit`. This is a Matlab version of the standard testing library used in Java, C++, etc.
 
