@@ -50,11 +50,11 @@ We also use a `Temporary file share` to pass large temporary files and directori
 
 ##### README
 
-A `README` should always exist at the top level for a sub-directory in `raw`. It contains the following information:
+A `README` should always exist at the top level of a sub-directory in `raw`. It contains the following information:
 - Overview: A one-sentence description of the dataset.
 - Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
-- Source: A description of when, where, how and by whom the dataset are obtained. The goal is that anyone who follows the instruction exactly and has the right access should be able to obtain the dataset.
-- Notes: Other related notes not falling into the above category.
+- Source: A description of when, where, how and by whom the dataset is obtained. The goal is that anyone who follows these instructions exactly and has the right access should be able to obtain the dataset.
+- Notes: Other related notes not falling into the above categories.
 
 ##### Provenance
 
