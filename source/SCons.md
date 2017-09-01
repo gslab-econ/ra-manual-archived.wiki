@@ -1,5 +1,5 @@
 
-`SCons` is a software construction tool written in python. We use `SCons` to execute the scripts in a repository and to track dependencies between files. One should think of the repository as a directed acyclic graph (DAG), where files are the nodes and dependencies are the edges. The acyclic nature of the dependency structure is crucial.  
+`SCons` is a software construction tool written in python. We use `SCons` to execute the scripts in a directory and to track dependencies between files. One should think of the directory as a directed acyclic graph (DAG), where files are the nodes and dependencies are the edges. The acyclic nature of the dependency structure is crucial.  
 
 At the root of the directory, we have an `SConstruct` file. `SConstruct` sets the environment for later scripts and is the head of the DAG. `SConstruct` has two key outputs. In `output`, it produces an `sconstruct.log` with the exit status of each `SConscript` that is run during a given execution. In the root of the directory, it outputs `.sconsign.dblite`. This file stores the MD5 hash and time-stamp at the end of the directory's execution for each file that is being tracked (i.e., all files specified as 'targets' or 'source' -- see below for definitions). 
 
@@ -57,4 +57,4 @@ Other principles:
 
   *  We should only be calculating the MD5 hash if the timestamp has changed (e.g., `env.Decider('MD5-timestamp')`), otherwise we waste time on computing the hash when it is not needed. This is especially important when we have large files.
 
-  *  `.sconsign.dblite` must be committed with any changes to the DAG (i.e., any part of the repository desginated as a 'source' or 'target'). Otherwise, the code will have to be re-run when checked out on a different machine.
+  *  Do not commit `.sconsign.dblite`. Otherwise the information it stores may fall out of sync with the actual state of the directory when someone new clones the repository. 

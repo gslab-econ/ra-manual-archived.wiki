@@ -1,99 +1,88 @@
 
 Our standard repository template can be found at https://github.com/gslab-econ/template. 
 
-### Naming convention
+## Top level organization
 
-New repositories, data directories, etc. should be named using the lowercase alphabet and underscores (no hyphens). 
+The top level of every repository should have four types of items. 
 
-### readme.md
+### README.md
 
- * All repositories should be self-contained. As such, the readme should include all information required to setup and run the directory. This includes any GSLab standard build software or environment settings and all non-standard build software or environment settings. 
+The readme should include a brief description of what the repository does and all the prerequisites for the code inside. 
 
-### /source/ and /build/
+### /config/
 
- * The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to its corresponding `output` subdirectory). 
-
- * All external data/files should be placed in `build/externals` when downloaded. This `build/externals` directory is not cached (see below with regards to caching).
-
- * There are three primary methods of populating `build/externals` (in decreasing robustness):
-    * Download the data from its source (DropBox, Google Drive, SVN, etc.) in a revision-stable manner.
-    * Point to a locally synced version of the data source and (optionally) check that it is up-to-date.
-    * Point to a local directory; in this case, the user must verify that the local data's version is correct.
-
-### /source/lib/
-
- * We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the repository. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
-
- * The `/source/lib/` directory should be committed to the GitHub repository for versioning.
-
-### cache directory
-
- * Scons allows users to point towards a [cache](http://scons.org/doc/2.0.1/HTML/scons-user/c4213.html) of already built targets. This is used to speed up builds when certain targets have long development times.
-
-### /release/
-
- * The final 'output' of a repository should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
-
- * Large files should be put into `/release/lg/`, where they will not be versioned. Small files should be put in `/release/` or subfolders and versioned with git(-lfs).
-
- * Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, change to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
-    * `scons mode=dev` or
-    * do not `git add` the `/release/` subdirectory in an issues branch.
-
- * Whenever an issue branch is merged into a master branch, a 'release' should be made by creating a GitHub tag with the issue branch's name and uploading the current `/release/` folder to Drive/Dropbox.
+The config directory contains scripts to fulfill prerequisites. We prefer prerequisites to be tracked and installed by the scripts in this directory. If that's possible, the readme should point to the necessary scripts. If not, the steps to meet each prerequisite are explicitly enumerated in the readme.
 
 ### /issues/
 
  * The `/issues/` directory is discussed in the Issues section on the Task page of this manual's Project Management section.
 
-### Code libraries
+### `.git*`
 
- * Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, and `gslab_stata`. 
+The `.git` directory is used to store our version history. Its associated `.gitattributes` and `.gitignore` files are used to store settings for what `.git` tracks. 
 
- * It is important that our code libraries maintain stable and usable code because it may be drawn on by any user at any time. We accomplish this by following a standard set of conventions. 
+### SCons subdirectories
 
-      * Inside a code library, each package is stored in its own directory. By default we give the package directory the same name as the package. 
+These directories have code to create a dataset, analyze data, produce papers and slides, etc. Several of these directories can exist within the same repository, but multiple directories should never accomplish the same type of task. It's good to have `analysis` and `paper_slides` but not `analysis_a` and `analysis_b`. Each of these directories is built with SCons. 
 
-      * We use a single master branch to store the most recent stable version of all packages in a code library. We create one development branch from the master branch to store modifications that will be included in the next release of a package. Each development branch should be named `development_packagename`. Upon merging from the development branch to the master branch, the final commit should be given an annotated tag following [semantic versioning](http://semver.org/) guidelines.
+## SCons subdirectory organization
 
-      * To edit the code in a package we create a new issue-specific branch from the development branch. The default name scheme is `development_packagename_issue###` and follows GSLab conventions. Once the issue is resolved, we merge the issue specific branch back into the development branch, update the version, and await the next release. All code in the master and development branches should always run without errors. 
+### SCons and configuration files
 
+We store files to run and configure SCons at the top level of directory. Read about them in the template's readme and the SCons section.
 
-### Templates 
+### /source/ and /build/
 
-To create a new repository from the `template` repository, follow the steps below.
+ The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to its corresponding `output` subdirectory). 
 
-1.  Create the new repository w/ appropriate permissions & clone
-2.  Prohibit merge commits so that the repository only permits squash merges
-3.  Manually copy all files and folders from the template into the new repository, being sure to include the hidden .gitattributes and .gitignore files
+ Version `source` but not `build`.
 
+ * All external data/files should be placed in `externals` when downloaded. This `build/external/` directory is not cached (see below with regards to caching).
 
+### /source/lib/
 
-The following code can be used to execute the copy
+ We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the SCons subdirectory. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
 
-```		
-# Run this script from the /template/ directory.		
-echo "Enter the new gslab-econ repository's name here."		
-read REPO_NAME		
-		
-cd ..		
-		
-git clone git@github.com:gslab-econ/$REPO_NAME		
-		
-# Remove the template's .git repository		
-rm -rf  template/.git		
-		
-cp -a template/ $REPO_NAME/		
-		
-rm -rf template		
-		
-cd $REPO_NAME		
-		
-rm repo_maker.sh		
-		
-git add .gitignore		
-git add .				
-		
-git commit -m "Initialised repository with the gslab-econ template."		
-git push		
-```
+ The `/source/lib/` directory should be committed to the GitHub repository for versioning.
+
+ ### /source/raw/
+
+Small raw data files that are specific to a single repository may be permanently stored in `/source/raw/`. They should be stored following the raw data protocol described in Storage.
+
+### /release/
+
+ The final "output" of a SCons subdirectory should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
+
+ Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, changes to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
+    * Run SCons with `mode=dev` (the default) or
+    * do not `git add` the `/release/` subdirectory in an issues branch.
+
+ We create a release whenever a SCons subdirectory reaches an important mark. Each release is sent to two locations: the GitHub repository and `release/<repository name` in the Dropbox release team folder. 
+
+ Whenever we reach an important point in a project,  a release should be made by creating a GitHub tag with the issue branch's name and uploading the current `/release/` folder to Dropbox at `release/<repository name>`. 
+
+## cache directory
+
+Scons allows users to point towards a [cache](http://scons.org/doc/2.0.1/HTML/scons-user/c4213.html) of already built targets. This is used to speed up builds when certain targets have long development times. The default location for a cache is on Dropbox in `cache/<repository name>`.
+
+## Code libraries
+
+ Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, and `gslab_stata`. 
+
+ It is important that our code libraries maintain stable and usable code because it may be drawn on by any user at any time. We accomplish this by following a standard set of conventions. 
+
+    * Inside a code library, each package is stored in its own directory. By default we give the package directory the same name as the package. 
+
+    * We use a single master branch to store the most recent stable version of all packages in a code library. We create one development branch from the master branch to store modifications that will be included in the next release of a package. Each development branch should be named `development_packagename`. Upon merging from the development branch to the master branch, the final commit should be given an annotated tag following [semantic versioning](http://semver.org/) guidelines.
+
+    * To edit the code in a package we create a new issue-specific branch from the development branch. The default name scheme is `development_packagename_issue###` and follows GSLab conventions. Once the issue is resolved, we merge the issue specific branch back into the development branch, update the version, and await the next release. All code in the master and development branches should always run without errors. 
+
+### Settings 
+
+The following is a list of default settings for a new repository. Only violate them if you have a good reason or have been instructed to do so.
+
+* Initialize as a private repository (keep our information secure)
+* Grant all RAs Admin access (reduce administrative burden)
+* Only permit squash merges (keep a readable commit history in the master branch)
+* Repositories, directories, filenames, variables, etc. should use the lowercase alphabet and underscores (no hyphens). Issue branches can use numbers and the `#` sign.
+
