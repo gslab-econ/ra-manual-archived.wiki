@@ -32,7 +32,7 @@ A `README` should always exist at the top level of a subdirectory in `raw`. It c
 
 A `provenance` file should always exist in `data` for a subdirectory in `raw`. It should be created by the function `make_provenance()` in `gslab_scons` and contain the following information:
 
-* A GSLab signature, the name of the directory, and when appropriate GitHub release information.  
+* A GSLab signature, the name of the directory, and (when appropriate) GitHub release information.  
 * A summary of the directory information including the size, the total number of files, and the last modification time.
 * A copy of the `README`.
 * A summary of the information for each file in the directory in |-delimited format, with an upper limit on the number of files. We record each file's path, size, last modification time, and optionally [checksum](https://en.wikipedia.org/wiki/Checksum).
