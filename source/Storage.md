@@ -28,7 +28,7 @@ We use Dropbox to store large raw and intermediate data files and [`rclone`](htt
 
 We use the `gslab_data` team folder as our primary storage location. Raw files are stored in its `raw` subdirectory and `intermediate` files in `intermediate`. 
 
-We also use a `Temporary file share` to pass large temporary files and directories between one another when nececssary. Nothing in this directory should be considered stable by default.
+We also use a `Temporary file share` to pass large temporary files and directories between one another when necessary. Nothing in this directory should be considered stable by default.
 
 ##### Permission control
 
@@ -70,7 +70,7 @@ The minimum structure would be `data`, `source`, and `README`, when no cleaning 
 
 #### README
 
-A `README` should always exist at the top level of a sub-directory in `raw`. It contains the following information:
+A `README` should always exist at the top level of a subdirectory in `raw`. It contains the following information:
 * Overview: A one-sentence description of the dataset.
 * Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
 * Source: A description of when, where, how and by whom the dataset is obtained. The goal is that anyone who follows these instructions exactly and has the right access should be able to obtain the dataset.
@@ -78,11 +78,11 @@ A `README` should always exist at the top level of a sub-directory in `raw`. It 
 
 #### Provenance
 
-A `provenance` file should always exist in `data` for a sub-directory in `raw`. It should be created by code in `gslab_scons` and contain the following information:
+A `provenance` file should always exist in `data` for a subdirectory in `raw`. It should be created by the function `make_provenance()` in `gslab_scons` and contain the following information:
 
 * A GSLab signature, the name of the directory, and when appropriate GitHub release information.  
 * A summary of the directory information including the size, the total number of files, and the last modification time.
 * A copy of the `README`.
 * A summary of the information for each file in the directory in |-delimited format, with an upper limit on the number of files. We record each file's path, size, last modification time, and optionally [checksum](https://en.wikipedia.org/wiki/Checksum).
-* `provenance` files for all external resources are appended to the sub-directory's `provenance` file.
-* Do not edit the provenance by hand.
+* `provenance` files for all external resources are appended to the subdirectory's `provenance` file.
+* Do not edit the `provenance` file by hand.

@@ -15,7 +15,7 @@ The config directory contains scripts to fulfill prerequisites. We prefer prereq
 
 ### /issues/
 
- * The `/issues/` directory is discussed in the Issues section on the Task page of this manual's Project Management section.
+ * The `/issues/` directory is discussed in the "Task deliverables" section on the Tasks page of this manual's Project Management section.
 
 ### `.git*`
 
@@ -23,7 +23,7 @@ The `.git` directory is used to store our version history. Its associated `.gita
 
 ### SCons subdirectories
 
-These directories have code to create a dataset, analyze data, produce papers and slides, etc. Several of these directories can exist within the same repository, but multiple directories should never accomplish the same type of task. It's good to have `analysis` and `paper_slides` but not `analysis_a` and `analysis_b`. Each of these directories is built with SCons. 
+These subdirectories have code to create a dataset, analyze data, produce papers and slides, etc. Several of these subdirectories can exist within the same repository, but multiple subdirectories should never accomplish the same type of task. Each of these subdirectories is built with SCons. 
 
 ## SCons subdirectory organization
 
@@ -33,33 +33,31 @@ We store files to run and configure SCons at the top level of directory. Read ab
 
 ### /source/ and /build/
 
- The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to its corresponding `output` subdirectory). 
+The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to its corresponding `output` subdirectory). 
 
- Version `source` but not `build`.
+Version `source` but not `build`.
 
- * All external data/files should be placed in `externals` when downloaded. This `build/external/` directory is not cached (see below with regards to caching).
+All external data/files should be placed in `externals` when downloaded. This `build/external/` directory is not cached (see below with regards to caching).
 
 ### /source/lib/
 
- We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the SCons subdirectory. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
+We use the `/source/lib/` directory (if necessary) to store code that is used in more than one location within the SCons subdirectory. Code in the lib repository should be unit tested. If the code will be used in more than one repository, it should be moved to the appropriate code library.
 
- The `/source/lib/` directory should be committed to the GitHub repository for versioning.
+The `/source/lib/` directory should be versioned. 
 
- ### /source/raw/
+### /source/raw/
 
 Small raw data files that are specific to a single repository may be permanently stored in `/source/raw/`. They should be stored following the raw data protocol described in Storage.
 
 ### /release/
 
- The final "output" of a SCons subdirectory should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
+The final "output" of a SCons subdirectory should be [installed](http://scons.org/doc/1.2.0/HTML/scons-user/c2848.html) into `/release/`. 
 
- Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, changes to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
-    * Run SCons with `mode=dev` (the default) or
-    * do not `git add` the `/release/` subdirectory in an issues branch.
+Every time an issue branch is merged into a `master` branch, the `source` and `release` folders should agree. However, in issue branches, changes to the release files should typically not be committed unless necessary. There are two ways to accomplish this:
+* Run SCons with `mode=dev` (the default) or
+* do not `git add` the `/release/` subdirectory in an issues branch.
 
- We create a release whenever a SCons subdirectory reaches an important mark. Each release is sent to two locations: the GitHub repository and `release/<repository name` in the Dropbox release team folder. 
-
- Whenever we reach an important point in a project,  a release should be made by creating a GitHub tag with the issue branch's name and uploading the current `/release/` folder to Dropbox at `release/<repository name>`. 
+We create a release using `gslab_python` custom release tool `release.py` whenever a SCons subdirectory reaches an important mark. Each release is sent to two locations: the GitHub repository and `release/<repository name>/` in the Dropbox release team folder. Notes on `release.py` are found [here](https://github.com/gslab-econ/gslab_python/tree/master/gslab_scons).
 
 ## cache directory
 
@@ -67,9 +65,9 @@ Scons allows users to point towards a [cache](http://scons.org/doc/2.0.1/HTML/sc
 
 ## Code libraries
 
- Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, and `gslab_stata`. 
+Some repositories in GSLab hold code for use across multiple repositories and projects. We refer to these repositories as code libraries. Some examples are `gslab_r`, `gslab_python`, and `gslab_stata`. 
 
- It is important that our code libraries maintain stable and usable code because it may be drawn on by any user at any time. We accomplish this by following a standard set of conventions. 
+It is important that our code libraries maintain stable and usable code because it may be drawn on by any user at any time. We accomplish this by following a standard set of conventions. 
 
     * Inside a code library, each package is stored in its own directory. By default we give the package directory the same name as the package. 
 
