@@ -16,7 +16,7 @@ raw
 - `orig` stores the original dataset that needs cleaning. No edits should be made to the dataset in `orig` prior to storing.
 - `data` stores the original dataset that does not need cleaning, or the cleaned dataset from `orig`, together with a `provenance` file that records the status of this directory.
 - `source` contains an optional cleaning script that involves some light cleaning steps and a `make.py` that executes the cleaning script and produces the `provenance` for `data`. The cleaned dataset and the `provenance` should be sent to `data`. If no clean step is needed, `make.py` only produces the `provenance`.
-- `docs` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a [`README`](https://github.com/gslab-econ/ra-manual/wiki/Storage#readme). If no such files or information exist, this directory can be omitted.
+- `docs` contains documentation related to the raw data, including codebooks, licenses, email correspondence, etc, or any detailed information not suitable for a `README`. If no such files or information exist, this directory can be omitted.
 
 The minimum structure would be `data`, `source`, and `README`, when no cleaning is needed and no additional documentation exists. Any further cleaning or analysis should be in a different repository (git-versioned), pulling things from `data`. This pull should include the `provenance` file together with the dataset.
 
