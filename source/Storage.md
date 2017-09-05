@@ -1,9 +1,7 @@
 
 The way we set up storage is based on an important principle: Any task you work on should be either completed (all files are clean, documented, and checked into the system ready for others to use them) or abandoned (all files deleted), but never left indefinitely in a half-finished state. This will be easy if you structure your work in discrete chunks and follow the rules of organization, documentation, commenting, etc. as you go.
 
-### Main locations
-
-#### GitHub
+### GitHub
 
 GitHub is our main storage location for code and small data files.
 
@@ -20,28 +18,28 @@ All non-diffable files should be added to the git-lfs tracking (e.g., `git lfs t
 
 The total size of the files within the regular GitHub storage should not exceed 1 GB per repository (including version history). The total size of a repository, including all files in LFS and their version history, should not exceed 5 GB. If a repository uses input or produces output that is larger than this, the large input or output files should be stored separately.
 
-#### Dropbox
+### Dropbox
 
 We use Dropbox to store large raw and intermediate data files and [`rclone`](https://rclone.org/) to access them. Raw data files should be changed infrequently, if ever. 
 
-##### Locations
+#### Locations
 
 We use the `gslab_data` team folder as our primary storage location. Raw files are stored in its `raw` subdirectory and `intermediate` files in `intermediate`. 
 
 We also use a `Temporary file share` to pass large temporary files and directories between one another when necessary. Nothing in this directory should be considered stable by default.
 
-##### Permission control
+#### Permission control
 
 *  The default permission for the `gslab_data`, `raw`, and `intermediate` directories is *can edit* so that all shared members can add new subdirectories in this folder.
 *  Set stable subdirectories to *can view*.
 *  To edit a stable directory, an administrator (MG, JMS, or an RA with admin responsibilities)  will need to change the permission of that directory from **can view** to **can edit**. Note that all subdirectories of that directory will inherit such change.
 
-##### Storage and revisions 
+#### Storage and revisions 
 
 We have theoretically unlimited potential storage on Dropbox, but our capacity at any point in time is limited. Before adding new assets, check that they will not exceed the cap. If they will exceed the cap—or if we seem to be running low on storage space—contact MG.    
 
 Dropbox supports unlimited version history for all files, unless the history is explicitly deleted. We should always use the most up-to-date version of each file. If there is an error with the most recent version, it should be fixed (possibly using the version history).
 
-##### Selective sync
+#### Selective sync
 
 We need to be careful that Dropbox does not automatically sync the entire `gslab_data` team folder to our hard drives. This will fill up all available disk space and can cause performance and memory issues. We recommend that you do not automatically sync `gslab_data` or any of its subdirectories. Rather, use `rclone` to download a directory when you need it, and remove the directory when you're done.
