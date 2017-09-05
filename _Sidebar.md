@@ -19,7 +19,8 @@
   *  Coding Principles
       *  [Code Style](https://github.com/gslab-econ/ra-manual/wiki/Code-Style)
       *  [Unit Testing](https://github.com/gslab-econ/ra-manual/wiki/Unit-Testing)
-      *  [Data Storage and Data Structures](https://github.com/gslab-econ/ra-manual/wiki/Data-Storage-and-Data-Structures)
+      *  [Data Storage]((https://github.com/gslab-econ/ra-manual/wiki/Data-Storage)
+      *  [Data Structure](https://github.com/gslab-econ/ra-manual/wiki/Data-Structure)
   *  [Paper Production](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production)
   *  [PhD Application](https://github.com/gslab-econ/ra-manual/wiki/PhD-Application)
   *  Appendix A: Style Guides
