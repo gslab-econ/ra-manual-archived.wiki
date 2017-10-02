@@ -1,6 +1,6 @@
 ### Raw data protocol
 
-Every subdirectory with raw data should have the following structure, whether on GitHub, Dropbox, or elsewhere. We use this structure to keep our raw data organized and easy to search through. It also helps us maintain and evaluate the integrity of our data, whether stored raw or exported to other locations.
+Every subdirectory with raw data should have the following structure, whether on GitHub, Dropbox, or elsewhere (see "Computing Environment/Storage" for more information). We use this structure to keep our raw data organized and easy to search through. It also helps us maintain and evaluate the integrity of our data, whether stored raw or exported to other locations.
 
 ```
 raw

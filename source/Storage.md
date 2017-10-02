@@ -40,6 +40,29 @@ We have theoretically unlimited potential storage on Dropbox, but our capacity a
 
 Dropbox supports unlimited version history for all files, unless the history is explicitly deleted. We should always use the most up-to-date version of each file. If there is an error with the most recent version, it should be fixed (possibly using the version history).
 
-#### Selective sync
+#### Local copies
 
-We need to be careful that Dropbox does not automatically sync the entire `gslab_data` team folder to our hard drives. This will fill up all available disk space and can cause performance and memory issues. We recommend that you do not automatically sync `gslab_data` or any of its subdirectories. Rather, use `rclone` to download a directory when you need it, and remove the directory when you're done.
+We need to be careful that Dropbox does not automatically sync the entire `gslab_data` team folder to our hard drives. This will fill up all available disk space and can cause issues (including corrupting your User Account on macOS. We recommend two possible remedies: Partitioning or `rclone` (GSLab RAs currently use the latter). 
+
+##### Partitioning
+
+Partition your hard drive into two parts: one with OS/User Account information and another where Dropbox local sync resides. Since DropBox automatically sync newly-added subfolders under team-shared folders (see [here](https://www.dropboxforum.com/t5/Syncing-and-uploads/Stop-new-folders-from-syncing-automatic/m-p/30329)), we implement an email protocol where members are notified with a new upload of more than 10 Gbs. 
+
+*Pro*: There is automatic syncing when there are upstream changes. 
+
+*Con*: [Packing problem](https://en.wikipedia.org/wiki/Disk_partitioning#Disadvantages_of_multiple_partitions). High setup cost for a new machine. Automatic download can still overfill available space. The email protocol is not robust.
+
+##### `rclone`
+
+Use `rclone` to selectively downloaded directories from Dropbox.
+
+*Pro*: Can be integrated into SCons workflow to check synchronization with upstream copy before data build. A lot more portable than setting up a new partition. Save storage space.
+
+*Con*: If the subdirectory has a lot of small files, `rclone` may take slightly longer than Dropbox sync. THere's also a small fixed cost in starting work on a new project since you'll have to `rclone` a new directory instead of looking in your local Dropbox sync.
+
+
+
+
+
+
+
