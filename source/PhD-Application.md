@@ -11,7 +11,7 @@ The primary way of evaluating (i) is to look at the history of courses the candi
 
 The primary way of evaluating (ii) is through letters of recommendation. The best letters are from well-recognized faculty at top institutions and speak not only to the candidate’s proficiency in research tasks but also to their creativity in developing and executing independent research ideas. The best candidates can supplement these letters with concrete independent research, from an undergraduate thesis or other independent project.
 
-During your time as an RP you can improve how PhD programs will evaluate you on both of these dimensions. It is our job to design the work you do as an RP to ensure that, in addition to getting our own work done, we also put ourselves in a good position to evaluate your research skills in our letters.
+During your time as an RA you can improve how PhD programs will evaluate you on both of these dimensions. It is our job to design the work you do as an RA to ensure that, in addition to getting our own work done, we also put ourselves in a good position to evaluate your research skills in our letters.
 
 The rest is largely up to you. However, we can contribute to the other aspects of your application by advising you on courses, providing feedback on application materials, and giving you guidance on independent research. In addition, our letters allow us to make credible statements about “softer” elements of your application, such as the quality of independent research you have done.
 
@@ -33,7 +33,7 @@ You are responsible for scheduling this meeting. Please e-mail us by week 10 of 
 
   *  A list of courses taken in the current quarter with whatever information you have on grade outcomes (exam grades, problem set grades, etc.)
 
-  *  A *brief* summary of the main areas of RP work you have been involved in over the past quarter.
+  *  A *brief* summary of the main areas of RA work you have been involved in over the past quarter.
 
   *  An outline of any other issues you wish to discuss regarding your progress.
 
@@ -66,9 +66,9 @@ Below is a list of the elements of your application that it will be useful for u
 
       *  A draft of your CV.
 
-      *  A list of what you see as your most impressive accomplishments in your RP work.
+      *  A list of what you see as your most impressive accomplishments in your RA work.
 
-      *  A list of the main things you think you’ve learned / main ways in which you’ve improved in your RP work.
+      *  A list of the main things you think you’ve learned / main ways in which you’ve improved in your RA work.
 
       *  After you send us these materials, you should contact us to schedule a meeting so that we can have a final conversation about your application.
 
