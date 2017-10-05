@@ -43,7 +43,19 @@ Note that these meetings are meant to guarantee a minimum to the frequency of ou
 
 After the meeting, please post to our shared Evernote notebook a brief summary of what we discussed and e-mail this summary to us. We will write back and confirm or amend your understanding as needed. This way, we can be sure to stay on the same page.
 
-## Preparing your application
+## Advice for writing a personal statement
+
+We suggest that your personal statement be:
+* `<10%` personal narrative. This should be minimal unless there are facts in your personal background that are truly unusual and may change how people think about your file.
+* `10-20%` description of your past record & accomplishments including RA work. There's no need here for extensive detail about what you did in your RA work; our letters will flesh that out. A high-level summary is fine.
+* `20-30%` summary of prior independent research. By far the most important thing to communicate is your ability to think clearly and independently about research. This is the hardest thing to tell from the rest of your application. You want to show that you can articulate a research question, motivate why it's important, and lay out a credible strategy for answering it.
+* `>50%` outlining your research agenda for grad school and beyond. Include a detailed description of one or more proposed research projects. You will not be committed to actually doing what you propose once you get to grad school. What is important is the thinking and understanding that's revealed in laying out a plan. But if you have made some concrete progress on these projects, that's a bonus, and you should make it clear.
+
+Some other principles:
+* Avoid wasting space repeating things that will be clear from other parts of your application. Use this to communicate things the rest of the application won't, or to add emphasis to very important aspects of your file.
+* We usually recommend against including names of specific faculty or other content customized to individual schools. The upside is small -- anybody decent applying to these programs is capable of looking up names on a website -- and the downside risk of making a mistake can be large.
+
+## Timeline
 
 Below is a list of the elements of your application that it will be useful for us to know about. Adhering to the deadlines below will allow us to write the strongest possible letter for you and to give you informed and timely advice on other aspects of your application. Ultimately, of course, it is your application, and (with the exception of deadlines for recommendation letters) you are free to ignore these suggestions.
 
