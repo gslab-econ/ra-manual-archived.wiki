@@ -92,3 +92,7 @@ Below is a list of the elements of your application that it will be useful for u
 
       *  Any program decisions (acceptances/rejections) that you receive.
     
+
+## Application Logistics
+
+PhD applications generate a large volume of emails to those writing reference letters. Jesse and Matt have separate email addresses they use for this purpose. You should check with them to get the appropriate address and use this address rather than their regular email on all applications.
