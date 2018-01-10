@@ -1,5 +1,6 @@
+## 
 
-Our standard repository template can be found at https://github.com/gslab-econ/template. You should read its readme, meet its dependencies, and be familiar with its structure and function. 
+Our standard repository template can be found at https://github.com/gslab-econ/template. New repositories are created by following the copy instructions in its readme. You should read the template's readme, meet its dependencies, and be familiar with its structure and function. 
 
 ## Top level organization
 
