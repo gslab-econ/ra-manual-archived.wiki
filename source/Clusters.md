@@ -42,7 +42,7 @@ You should follow the protocol defined by the points below before submitting a j
 MG has purchased resources on Stanford's Sherlock 2 cluster. Jobs submitted to this partition only compete with other lab members for resources, and interactive jobs can request all available resources. The partition consists of:
 * a single [Dell C6320 server](https://srcc.stanford.edu/private/sherlock-qtr-order) with 20 cores, 256G of RAM, and a 200G SSD.
 
-To submit jobs to this partition add `p gentzkow` to job submission requests. 
+To submit jobs to this partition add `-p gentzkow` to job submission requests. 
 
 #### Stanford Humanities and Sciences nodes
 
