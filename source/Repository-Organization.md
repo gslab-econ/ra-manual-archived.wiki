@@ -34,7 +34,9 @@ We store files to run and configure SCons at the top level of directory. Read ab
 
 ### /source/ and /build/
 
-The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory or file in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send some output to its corresponding `output` subdirectory). 
+Code to produce intermediate or final output is kept in `source`. Its output is stored in `build`.
+
+The `source` and `build` directories typically have a parallel structure (i.e. a subdirectory in `source` should typically appear in the same relative location in `build`, and any code run from `source` should typically send output to its corresponding `build` subdirectory). 
 
 Version `source` but not `build`.
 
