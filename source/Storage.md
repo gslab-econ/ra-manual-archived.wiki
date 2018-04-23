@@ -42,15 +42,18 @@ Dropbox supports unlimited version history for all files, unless the history is 
 
 #### Local copies
 
-We need to be careful that Dropbox does not automatically sync the entire `gslab_data` team folder to our hard drives. This will fill up all available disk space and can cause issues (including corrupting your User Account on macOS. We recommend two possible remedies: Partitioning or `rclone` (GSLab RAs currently use the latter). 
+We need to be careful that Dropbox does not automatically sync the entire `gslab_data` team folder to our hard drives. This will fill up all available disk space and can cause issues (including corrupting your User Account on macOS). We recommend three possible remedies: Dropbox sync settings, `rclone`, or  Partitioning. (GSLab RAs currently mix the first two.)
 
-##### Partitioning
+##### Dropbox sync settings
 
-Partition your hard drive into two parts: one with OS/User Account information and another where Dropbox local sync resides. Since DropBox automatically sync newly-added subfolders under team-shared folders (see [here](https://www.dropboxforum.com/t5/Syncing-and-uploads/Stop-new-folders-from-syncing-automatic/m-p/30329)), we implement an email protocol where members are notified with a new upload of more than 10 Gbs. 
+Use some combination of Dropbox's (team) selective sync and smart sync protocols.
+* Team selective sync allows a Dropbox admin to opt all users out of syncing any team folder. Team members can override.
+* Selective sync allows you to opt out of syncing specific folders and sub-folders. 
+* Smart sync will sync pointers to the hard drive and convert them to files on-access
 
-*Pro*: There is automatic syncing when there are upstream changes. 
+*Pro*: Team selective sync keeps Dropbox from flooding newly connected devices. Selective sync allows users to use Dropbox syncing but only on desired folders. Smart sync keeps the files in these synced folders small and easy to manage.
 
-*Con*: [Packing problem](https://en.wikipedia.org/wiki/Disk_partitioning#Disadvantages_of_multiple_partitions). High setup cost for a new machine. Automatic download can still overfill available space. The email protocol is not robust.
+*Con*: Cannot integrate into SCons workflow.Team selective sync and smart sync require a paid Dropbox account. 
 
 ##### `rclone`
 
@@ -60,7 +63,13 @@ Use `rclone` to selectively downloaded directories from Dropbox.
 
 *Con*: If the subdirectory has a lot of small files, `rclone` may take slightly longer than Dropbox sync. THere's also a small fixed cost in starting work on a new project since you'll have to `rclone` a new directory instead of looking in your local Dropbox sync.
 
+##### Partitioning
 
+Partition your hard drive into two parts: one with OS/User Account information and another where Dropbox local sync resides. Since DropBox automatically sync newly-added subfolders under team-shared folders (see [here](https://www.dropboxforum.com/t5/Syncing-and-uploads/Stop-new-folders-from-syncing-automatic/m-p/30329)), we implement an email protocol where members are notified with a new upload of more than 10 Gbs. 
+
+*Pro*: There is automatic syncing when there are upstream changes. 
+
+*Con*: [Packing problem](https://en.wikipedia.org/wiki/Disk_partitioning#Disadvantages_of_multiple_partitions). High setup cost for a new machine. Automatic download can still overfill available space. The email protocol is not robust.
 
 
 
