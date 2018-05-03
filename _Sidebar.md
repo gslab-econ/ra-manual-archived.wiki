@@ -21,7 +21,6 @@
       *  [Unit Testing](https://github.com/gslab-econ/ra-manual/wiki/Unit-Testing)
       *  [Data Storage](https://github.com/gslab-econ/ra-manual/wiki/Data-Storage)
       *  [Data Structure](https://github.com/gslab-econ/ra-manual/wiki/Data-Structure)
-	  *  [Template and GSLab Python Development](https://github.com/gslab-econ/ra-manual/wiki/Template-and-GSLab-Python-Development)
   *  [Paper Production](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production)
   *  [PhD Application](https://github.com/gslab-econ/ra-manual/wiki/PhD-Application)
   *  Appendix A: Style Guides
@@ -31,5 +30,6 @@
       *  [Python](https://github.com/gslab-econ/ra-manual/wiki/Python)
       *  [Stata](https://github.com/gslab-econ/ra-manual/wiki/Stata)
       *  [C](https://github.com/gslab-econ/ra-manual/wiki/C)
+	  *  [Template and GSLab Python Development](https://github.com/gslab-econ/ra-manual/wiki/Template-and-GSLab-Python-Development)
   *  [Appendix B: Legacy Tools](https://github.com/gslab-econ/ra-manual/wiki/Appendix-B:-Legacy-Tools)
 
