@@ -53,7 +53,7 @@ Use some combination of Dropbox's (team) selective sync and smart sync protocols
 
 *Pro*: Team selective sync keeps Dropbox from flooding newly connected devices. Selective sync allows users to use Dropbox syncing but only on desired folders. Smart sync keeps the files in these synced folders small and easy to manage.
 
-*Con*: Cannot integrate into SCons workflow.Team selective sync and smart sync require a paid Dropbox account. 
+*Con*: Cannot integrate into SCons workflow. Team selective sync and smart sync require a paid Dropbox account. 
 
 ##### `rclone`
 
@@ -61,11 +61,11 @@ Use `rclone` to selectively downloaded directories from Dropbox.
 
 *Pro*: Can be integrated into SCons workflow to check synchronization with upstream copy before data build. A lot more portable than setting up a new partition. Save storage space.
 
-*Con*: If the subdirectory has a lot of small files, `rclone` may take slightly longer than Dropbox sync. THere's also a small fixed cost in starting work on a new project since you'll have to `rclone` a new directory instead of looking in your local Dropbox sync.
+*Con*: If the subdirectory has a lot of small files, `rclone` may take slightly longer than Dropbox sync. There's also a small fixed cost in starting work on a new project since you'll have to `rclone` a new directory instead of looking in your local Dropbox sync.
 
 ##### Partitioning
 
-Partition your hard drive into two parts: one with OS/User Account information and another where Dropbox local sync resides. Since DropBox automatically sync newly-added subfolders under team-shared folders (see [here](https://www.dropboxforum.com/t5/Syncing-and-uploads/Stop-new-folders-from-syncing-automatic/m-p/30329)), we implement an email protocol where members are notified with a new upload of more than 10 Gbs. 
+Partition your hard drive into two parts: one with OS/User Account information and another where Dropbox local sync resides. Since Dropbox automatically sync newly-added subfolders under team-shared folders (see [here](https://www.dropboxforum.com/t5/Syncing-and-uploads/Stop-new-folders-from-syncing-automatic/m-p/30329)), we implement an email protocol where members are notified with a new upload of more than 10 GBs. 
 
 *Pro*: There is automatic syncing when there are upstream changes. 
 
