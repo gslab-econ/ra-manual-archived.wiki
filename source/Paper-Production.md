@@ -13,6 +13,8 @@ Some general notes:
 
   *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to MG/JMS. If we are working on a deadline, please also e-mail MG/JMS to indicate that the deliverable is ready. Changes that MG/JMS do not need to review should be linked to via a GitHub commit link.
 
+  *  When deliverables may require MG/JMS to make edits, please indicate in the GitHub issue comment the name of the branch in which these edits should be made.
+
   *  For any task with multiple RPs and a single PDF deliverable, the task lead is responsible for pulling together comments from different RAs/RPs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
 
   *  For any task where there are clear typos or other errors to be made that you are 100 percent confident we would want to correct, the RAs should coordinate and implement these comments without asking MG/JMS for review. 
