@@ -24,6 +24,6 @@ The minimum structure would be `data` and `README`, when no cleaning is needed a
 
 A `README` should always exist at the top level of a subdirectory in `raw`. [Here](https://github.com/gslab-econ/ad-price-drivers/files/2897478/README.md.zip) is the template of `README`. It contains the following information:
 * Overview: A one-sentence description of the dataset.
-* Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
 * Source: A description of when, where, how and by whom the dataset is obtained. The goal is that anyone who follows these instructions exactly and has the right access should be able to obtain the dataset.
+* Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
 * Notes: Other related notes not falling into the above categories.
