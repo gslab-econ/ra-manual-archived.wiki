@@ -27,3 +27,6 @@ A `README` should always exist at the top level of a subdirectory in `raw`. [Her
 * Source: A description of when, where, how and by whom the dataset is obtained. The goal is that anyone who follows these instructions exactly and has the right access should be able to obtain the dataset.
 * Description: A detailed description of the contents of `orig` and `data`, and what changes the cleaning step makes (if any).
 * Notes: Other related notes not falling into the above categories.
+
+#### Archiving of legacy data
+Legacy data are stored in `/legacy_raw`, a directory at the same level as `/raw`. The name of the folder should reflect the date on which the data were archived. The folder structure inside `/legacy_raw` should be roughly the same as that inside `/raw`.
