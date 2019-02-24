@@ -29,4 +29,4 @@ A `README` should always exist at the top level of a subdirectory in `raw`. [Her
 * Notes: Other related notes not falling into the above categories.
 
 #### Archiving of legacy data
-Legacy data are stored in `/legacy_raw`, a directory at the same level as `/raw`. The name of the folder should reflect the date on which the data were archived. The folder structure inside `/legacy_raw` should be roughly the same as that inside `/raw`.
+Legacy data are stored in `/legacy_raw`, a directory at the same level as `/raw`. The folder structure inside `/legacy_raw` should be roughly the same as that inside `/raw`. The name of the folder should reflect the date on which the data were archived.
