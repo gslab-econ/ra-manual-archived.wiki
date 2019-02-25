@@ -22,7 +22,7 @@ The minimum structure would be `data` and `README`, when no cleaning is needed a
 
 #### README
 
-A `README` should always exist at the top level of a subdirectory in `raw`. [Here](https://github.com/gslab-econ/ad-price-drivers/files/2897478/README.md.zip) is the template of `README` with a summary of its contents.
+A `README` should always exist at the top level of a subdirectory in `raw`. [Here](https://github.com/gslab-econ/ra-manual/blob/91b9ac37738acda3b60a0822acc28ede2c530a5c/docs/readme.md) is the template of `README` with a summary of its contents.
 
 #### Archiving of legacy data
 Legacy data are stored in `/legacy_raw`, a directory at the same level as `/raw`. The folder structure inside `/legacy_raw` should mirror that inside `/raw`. The name of the folder should reflect the date on which the data were archived.
