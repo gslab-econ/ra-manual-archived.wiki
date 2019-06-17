@@ -23,6 +23,10 @@ Some general notes:
 
   *  An entire round of production should take no more than one week of work for 3-4 RAs. 
 
+## Task [PRESS]: Notify university communications office
+ 
+   * Check with MG/JMS whether this is needed
+
 ## Task [PRELIM]: Things to double-check in code & analysis
 
 ### Work allocation
