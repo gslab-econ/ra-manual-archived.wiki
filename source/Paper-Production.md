@@ -31,7 +31,10 @@ Some general notes:
 
 ### Work allocation
 
-  *  4 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 2              | (0.5 - 4)               | 1        | 
+
 
 ### Steps
   *  Bootstraps and simulations run with sufficiently high number of draws
@@ -46,7 +49,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  12 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 4              | (2 - 6)                 | 1        |
 
 ### Goals
 
@@ -64,7 +69,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  8 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 4              | (2 - 6)                 | 1        |
 
 ### Goals  
 
@@ -88,7 +95,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  16 hours each (2 RAs)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 4              | (8 - 24)                | 2        |
 
 ### Goals 
 
@@ -114,7 +123,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  6 hours each (2 RAs)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 6              | (4 - 8)                 | 2        |
 
 ### Goals 
 
@@ -142,7 +153,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  8 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 6              | (4 - 8)                 | 1        |
 
 ### Goals
 
@@ -158,7 +171,9 @@ Some general notes:
 
 ### Work allocation
    
-  *  4 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 1              | (0.5 - 2)               | 1        |
 
 ### Goals 
 
@@ -174,7 +189,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  4 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 1              | (0.5 - 2)               | 1        |
 
 ### Goals 
 
@@ -196,7 +213,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  8 hours (1 RA)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 6              | (4 - 12)                | 1        |
 
 ### Goals 
 
@@ -211,7 +230,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  8 hours each (2 RAs)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 8              | (4 - 12)                | 2        |
 
 ### Goals
 
@@ -231,7 +252,9 @@ Some general notes:
 
 ### Work allocation
 
-  *  8 hours each (2 RAs)
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 8              | (2 - 16)                | 2        |
 
 ### Goals 
 
