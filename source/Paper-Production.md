@@ -97,7 +97,7 @@ Some general notes:
 
   | Expected Hours | 50% Confidence Interval | # of RAs |
   | -------------- | ----------------------- | -------- |
-  | 4              | (8 - 24)                | 2        |
+  | 16             | (8 - 24)                | 2        |
 
 ### Goals 
 
