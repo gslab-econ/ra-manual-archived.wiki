@@ -226,6 +226,27 @@ Some general notes:
 
   *  A list of plots for which you think there are contrast issues in black and white, along with suggested fixes. (If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring.)
 
+
+## Task [MATH]: Check theoretical claims in the paper
+
+### Work allocation
+
+  | Expected Hours | 50% Confidence Interval | # of RAs |
+  | -------------- | ----------------------- | -------- |
+  | 8              | (2 - 16)                | 2        |
+
+### Goals 
+
+  *  All nontrivial mathematical claims in the paper are documented.
+
+  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope.
+
+### Deliverables 
+
+  *  A list of all theoretical claims that are made in the text of the paper that are not supported by (i) proofs in the main appendix, (ii) discussion/proofs in the online appendix, (iii) discussion/proofs in text.pdf. E.g., we may say It is easy to show that equations A, B, and C together imply equation D. You should not include claims that are completely obvious. We’re looking for things where if somebody came back and said I don’t believe this is true we would need to go back and do at least a couple of lines of algebra to confirm that we’re right.
+
+  *  A version of claims.pdf with comments noting, for each claim, either (i) a place it is referenced in the paper or online appendix, or (ii) that the claim does not appear to be referenced.
+
 ## Task [REPLY]: Check claims in responses to editor and referees [R&Rs only]
 
 ### Work allocation
@@ -248,25 +269,6 @@ Some general notes:
 
   *  A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
 
-## Task [MATH]: Check theoretical claims in the paper
-
-### Work allocation
-
-  | Expected Hours | 50% Confidence Interval | # of RAs |
-  | -------------- | ----------------------- | -------- |
-  | 8              | (2 - 16)                | 2        |
-
-### Goals 
-
-  *  All nontrivial mathematical claims in the paper are documented.
-
-  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope.
-
-### Deliverables 
-
-  *  A list of all theoretical claims that are made in the text of the paper that are not supported by (i) proofs in the main appendix, (ii) discussion/proofs in the online appendix, (iii) discussion/proofs in text.pdf. E.g., we may say It is easy to show that equations A, B, and C together imply equation D. You should not include claims that are completely obvious. We’re looking for things where if somebody came back and said I don’t believe this is true we would need to go back and do at least a couple of lines of algebra to confirm that we’re right.
-
-  *  A version of claims.pdf with comments noting, for each claim, either (i) a place it is referenced in the paper or online appendix, or (ii) that the claim does not appear to be referenced.
 
 ## Task [GALLEY]: Checking galley proofs 
 
