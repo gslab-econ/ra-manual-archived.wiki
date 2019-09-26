@@ -52,7 +52,7 @@ To run:
 Other principles:
 
   *  We must set `env = Environment(ENV = {'PATH' : os.environ['PATH']}, IMPLICIT_COMMAND_DEPENDENCIES = 0)`
-    *  `IMPLICIT_COMMAND_DEPENDENCIES = 0` tells SCons to not track the executables of any commands used, which will be different across machines.
+     *  `IMPLICIT_COMMAND_DEPENDENCIES = 0` tells SCons to not track the executables of any commands used, which will be different across machines.
     *  `ENV = {'PATH' : os.environ['PATH']}` gives SCons access to the PATH environment variable.
 
   *  We should only be calculating the MD5 hash if the timestamp has changed (e.g., `env.Decider('MD5-timestamp')`), otherwise we waste time on computing the hash when it is not needed. This is especially important when we have large files.
