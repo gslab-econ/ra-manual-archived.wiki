@@ -82,6 +82,8 @@ Below is a list of the elements of your application that it will be useful for u
 
       *  A list of the main things you think you’ve learned / main ways in which you’ve improved in your RA work.
 
+      *  Your GRE scores.
+
       *  After you send us these materials, you should contact us to schedule a meeting so that we can have a final conversation about your application.
 
   *  *Ongoing.* After September 30 please keep us posted in real time on:
