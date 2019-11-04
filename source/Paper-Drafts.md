@@ -26,3 +26,4 @@ For style questions not explicitly addressed here, we will follow whatever the A
 
   *  The “references” section of the online appendix should include only those references cited in the online appendix but *not* cited in the body of the paper.
 
+  *  Mathematical symbols and equations introduced mid-sentence should not be introduced with commas (e.g., "We define an indicator for treatment d_i ...", not "We define an indicator for treatment, d_i, ...").
