@@ -5,4 +5,4 @@ A "mothballed" repository refers to a repository where no further active work is
 3. Complete copies of all relevant data (both raw and cleaned) have been documented and stored somewhere safe and easily accessible.
 4. A "Mothball" page has been added to the repository wiki with a summary of what we did in the project, why we decided to pause work, and the state we are leaving things in.
 
-During this process, you are welcome to reach out to the previous comment makers if you need their input to satisfy the mothballing requirements.
+During this process, you are welcome to reach out to previous comment makers if you need their input to satisfy the mothballing requirements.
