@@ -8,6 +8,7 @@
       *  [Projects](https://github.com/gslab-econ/ra-manual/wiki/Projects)
       *  [Tasks](https://github.com/gslab-econ/ra-manual/wiki/Tasks)
       *  [Sprints](https://github.com/gslab-econ/ra-manual/wiki/Sprints)
+      *  [Mothball](https://github.com/gslab-econ/ra-manual/wiki/Mothball)
   *  Version Control
       *  [Repository Organization](https://github.com/gslab-econ/ra-manual/wiki/Repository-Organization)
       *  [Commit](https://github.com/gslab-econ/ra-manual/wiki/Commit)
