@@ -2,7 +2,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 
   *  Except where noted below, we use a "conversational" rule to decide where to put commas. There is no need to flag commas to be added or subtracted unless there is a clear typo or a significant issue of clarity or ambiguity.
 
-  *  References to numbered tables, figures, sections, and appendixes should be capitalized: “See Table 3” not “See table 3.”
+  *  References to numbered tables, figures, figure panels, sections, and appendixes should be capitalized: “See Table 3” not “See table 3.”
  
   * References to numbered equations should be lowercase: "See equation (3)" not "See Equation (3)". 
 
