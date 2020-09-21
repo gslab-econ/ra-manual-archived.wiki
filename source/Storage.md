@@ -55,6 +55,8 @@ Use some combination of Dropbox's (team) selective sync and smart sync protocols
 
 *Con*: Cannot integrate into SCons workflow. Team selective sync and smart sync require a paid Dropbox account. 
 
+*Note*: Because of some applications issues with spaces in file-paths, we recommend creating a symbolic link if the Dropbox installation is in your home directory as "Dropbox (GSLab)" to be named just "Dropbox" as follows `ln -s Dropbox\ \(GSLab\) Dropbox`.
+
 ##### `rclone`
 
 Use `rclone` to selectively downloaded directories from Dropbox.
